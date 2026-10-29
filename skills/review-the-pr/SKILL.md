@@ -12,9 +12,9 @@ Layer automated checks, fresh-context review, repo rules, human sign-off, and fa
 
 ## Machine checks and fresh-context passes
 
-Require actual command output (tests, build, visual diff), then review the diff in a fresh context separate from the author session. Reject specification gaming — deleting, skipping, or weakening tests, assertions, lints, or type/permission checks to reach green; edit a test only when its old assertion was provably wrong.
+Require actual command output (tests, build, visual diff), then review the diff in a fresh context separate from the author session. Reject specification gaming: deleting, skipping, or weakening tests, assertions, lints, or type/permission checks to reach green; edit a test only when its old assertion was provably wrong.
 
-Verify candidate findings before surfacing them, resolve each (fixed, false positive, intentional, won't-fix) to tune reviewer rules, flag each bug class once, re-review only new commits, and cap automated review-fix loops at a few rounds — if it still churns, rethink the approach. Encode repo-specific conventions and recurring review comments into in-repo rules or CI checks.
+Verify candidate findings before surfacing them, resolve each (fixed, false positive, intentional, won't-fix) to tune reviewer rules, flag each bug class once, re-review only new commits, and cap automated review-fix loops at a few rounds; if it still churns, rethink the approach. Encode repo-specific conventions and recurring review comments into in-repo rules or CI checks.
 
 ## Human sign-off and rollout
 

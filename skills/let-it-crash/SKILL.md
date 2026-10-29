@@ -20,13 +20,13 @@ Parse untrusted input once at the boundary into types that make illegal states u
 
 > Shotgun parsing is a programming antipattern whereby parsing and input-validating code is mixed with and spread across processing code — throwing a cloud of checks at the input, and hoping, without any systematic justification, that one or another would catch all the "bad" cases.
 
-Do not guard against hypothetical threats you cannot trigger concretely — expanding scope for speculative defenses is the user's call ([Fowler, Yagni](https://martinfowler.com/bliki/Yagni.html)):
+Do not guard against hypothetical threats you cannot trigger concretely; expanding scope for speculative defenses is the user's call ([Fowler, Yagni](https://martinfowler.com/bliki/Yagni.html)):
 
 > The code for the presumptive feature adds some complexity to the software, this complexity makes it harder to modify and debug that software, thus increasing the cost of other features.
 
 > Yagni only applies to capabilities built into the software to support a presumptive feature, it does not apply to effort to make the software easier to modify.
 
-Pick the exception-safety level each failure path requires — basic, strong, or no-throw ([Abrahams, Exception-Safety in Generic Components](https://docs.cppalliance.org/user-guide/exception-safety.html)) — and fail visibly instead of swallowing errors into corrupt state ([Shore, Fail Fast](https://martinfowler.com/ieeeSoftware/failFast.pdf); [PEP 20](https://peps.python.org/pep-0020/)):
+Pick the exception-safety level each failure path requires: basic, strong, or no-throw ([Abrahams, Exception-Safety in Generic Components](https://docs.cppalliance.org/user-guide/exception-safety.html)); fail visibly instead of swallowing errors into corrupt state ([Shore, Fail Fast](https://martinfowler.com/ieeeSoftware/failFast.pdf); [PEP 20](https://peps.python.org/pep-0020/)):
 
 > A system that fails fast does exactly the opposite: when a problem occurs, it fails immediately and visibly.
 
@@ -39,4 +39,4 @@ Silencing or defaulting belongs to the caller's contract; catch only to recover,
 
 > The Erlang philosophy for building fault-tolerant software can be summed up in two easy-to-remember phrases: "Let some other process fix the error" [...] "Let it crash"
 
-Assert internal invariants where relied on, and pair enforcement with detection — name the metric, check, or log that surfaces bypassed or pre-existing breaches and who watches it.
+Assert internal invariants where relied on, and pair enforcement with detection: name the metric, check, or log that surfaces bypassed or pre-existing breaches and who watches it.

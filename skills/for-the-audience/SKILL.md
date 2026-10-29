@@ -1,7 +1,7 @@
 ---
 name: for-the-audience
 disable-model-invocation: true
-description: "Turn messy working materials — threads, notes, review back-and-forth — into a self-contained document written for the audience that was not in the room."
+description: "Turn messy working materials into a self-contained document written for the audience that was not in the room. Use when threads, notes, or review back-and-forth must become a document."
 ---
 
 # For the Audience
@@ -10,7 +10,7 @@ Start from the [audience page of Google Technical Writing](https://developers.go
 
 > In other words, make sure your document provides the information that your audience needs but doesn't already have.
 
-Reconstruct what is true today against actual code or output; when a later message corrects an earlier one, update only what that correction touches. Structure around the reader's path — prerequisites, inputs, steps, verification — keeping real caveats and never inventing requirements to fill a template.
+Reconstruct what is true today against actual code or output; when a later message corrects an earlier one, update only what that correction touches. Structure around the reader's path (prerequisites, inputs, steps, verification), keeping real caveats and never inventing requirements to fill a template.
 
 Fold lasting corrections into the text and delete the back-and-forth, dead ends, one-off instructions, and compliance-only filler (route tool-only blocks to configs, fixtures, or logs; keep "why not X" only when it changes reader action; put the build narrative in a separate report unless writing a retrospective).
 

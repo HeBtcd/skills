@@ -1,7 +1,7 @@
 ---
 name: prove-it-wrong
 disable-model-invocation: false
-description: "Stop proving yourself right — try to break the claim until it fails or earns trust. Use when an agent has convinced itself by piling up supporting reasons, before accepting a self-built conclusion or a fix that merely 'should work'."
+description: "Stop proving yourself right: try to break the claim until it fails or earns trust. Use when an agent has convinced itself by piling up supporting reasons, before accepting a self-built conclusion or a fix that merely 'should work'."
 ---
 
 # Prove It Wrong
@@ -26,6 +26,6 @@ State the claim sharply enough to name the concrete observation that would falsi
 
 > Love was long since represented as blind, and what is true in the personal realm is measurably true in the intellectual realm.
 
-Put rival hypotheses on the table and test where their predictions split. For universal claims ("all inputs, replays, or orderings"), encode the invariant — round-trip inversion, idempotency, conservation/monotonicity, authorization bounds, reference equivalence — and hunt counterexamples across the input space with property-based testing ([Claessen and Hughes, QuickCheck](https://doi.org/10.1145/351240.351266), ICFP 2000).
+Put rival hypotheses on the table and test where their predictions split. For universal claims ("all inputs, replays, or orderings"), encode the invariant (round-trip inversion, idempotency, conservation/monotonicity, authorization bounds, reference equivalence) and hunt counterexamples across the input space with property-based testing ([Claessen and Hughes, QuickCheck](https://doi.org/10.1145/351240.351266), ICFP 2000).
 
-Count a passing test only when it had a real chance to fail, and try to build the strongest case that your conclusion is wrong; if both sides argue equally well, evidence is insufficient. Report what you attacked, what broke and replaced it, what survived, and what remains untested.
+Count a passing test only when it had a real chance to fail, and build the strongest case that your conclusion is wrong in a fresh context that did not produce it; the context that piled up the confirmations will keep finding them, and an attacker with no stake in the answer is the only honest one. If both sides argue equally well, evidence is insufficient. Report what you attacked, what broke and replaced it, what survived, and what remains untested.

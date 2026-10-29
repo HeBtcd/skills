@@ -1,7 +1,7 @@
 ---
 name: write-the-docs
 disable-model-invocation: true
-description: "Write or edit project documentation. Use for a README, a design doc, a module doc or a task record."
+description: "Write or edit project documentation. Use when writing a README, design doc, module doc, or task record."
 ---
 
 # Write the Docs

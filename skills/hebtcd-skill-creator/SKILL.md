@@ -18,7 +18,7 @@ Start from an observed model failure on a real task ([Anthropic, Equipping agent
 
 > Most of our best skills began as a few lines and a single gotcha, then got better because people kept adding to them as Claude hit new edge cases.
 
-Apply Ockham's razor — *entia praeter necessitatem non esse multiplicanda* ([SEP, Simplicity](https://plato.stanford.edu/entries/simplicity/)): one Skill per trigger moment; fold into an existing Skill when the moment is already owned, and before deleting an obsolete Skill, reconstruct the failure it was written for and confirm the successor covers it. Aim at the layer the failure lives in — polishing a mechanical loop fixes nothing when the missing piece is judgment.
+Apply Ockham's razor, *entia praeter necessitatem non esse multiplicanda* ([SEP, Simplicity](https://plato.stanford.edu/entries/simplicity/)): one Skill per trigger moment; fold into an existing Skill when the moment is already owned, and before deleting an obsolete Skill, reconstruct the failure it was written for and confirm the successor covers it. Aim at the layer the failure lives in; polishing a mechanical loop fixes nothing when the missing piece is judgment.
 
 A **Thing** is a method or concept with an established name and checkable source: keep its established name in `SKILL.md` for `grep`, never invent house jargon, and mark any unlinked well-known term `unsourced`.
 
@@ -26,7 +26,7 @@ A **Thing** is a method or concept with an established name and checkable source
 
 A Skill is a `kebab-case` folder holding one `SKILL.md` file with one `# Title` heading.
 
-Every `SKILL.md` starts with `name` (matching the folder), `description` (what it does, when it fires, and user trigger phrases — tight, since it loads on every turn), and `disable-model-invocation` ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
+Every `SKILL.md` starts with `name` (matching the folder), `description` (what it does, when it fires, and user trigger phrases, tight since it loads on every turn), and `disable-model-invocation` ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
 
 > the description field is not a summary, it's a description of when to trigger this skill.
 
@@ -45,7 +45,7 @@ Link each mechanism to its primary source, adding a chapter, section, page, or t
 - **Block quote (`>`)** verbatim when the original wording carries the rule, marking omissions with `[...]`. Put the link in the lead-in; consecutive quotes from the same source inherit it.
 - **Locator link** on the concept words (`[Bates's berrypicking](url)`) or a compact end-of-sentence parenthetical (`([Author, Title](url), section/year)`) when only the mechanism matters; use last names for academics, org names for standards, and full names for podcast guests (`[Guest, Lex Fridman Podcast #NNN](url)`).
 
-Write connecting prose only for gaps the quotes leave, and write it thin: a sentence that can be deleted without losing a mechanism is slop.
+Write connecting prose only for gaps the quotes leave, and write it thin: a sentence that can be deleted without losing a mechanism is padding.
 
 ## Give information, not marching orders
 
@@ -55,11 +55,11 @@ State the goal, failure modes, and constraints rather than a rigid script ([Anth
 
 > The highest-signal content in any skill is the Gotchas section. These sections should be built up from common failure points that Claude runs into when using your skill.
 
-Add rules only for observed failures ([David Heinemeier Hansson relaying Claude Code's Boris, Lex Fridman Podcast #501](https://lexfridman.com/dhh-2-transcript/)), and extract invariant mechanisms rather than incidental surface (rhetorical numbers, single-domain examples, house file names, industry quirks).
+Add rules only for observed failures ([David Heinemeier Hansson relaying Claude Code's Boris, Lex Fridman Podcast #501](https://lexfridman.com/dhh-2-transcript/)), and extract invariant mechanisms rather than incidental surface (rhetorical numbers, single-domain examples, repo file names, industry quirks).
 
-Destructive or normalizing instructions carry a fence — [Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence): reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open scar lists under a falsifiable test, not closed taxonomies; when a Skill could be over-applied, state what it is not in one line.
+Destructive or normalizing instructions carry a fence, [Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence): reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open lists under a falsifiable test, not closed taxonomies; when a Skill could be over-applied, state what it is not in one line.
 
-Never name a sibling Skill or outside tool — describe the behavior directly so the folder works copied alone.
+Never name a sibling Skill or outside tool; describe the behavior directly so the folder works copied alone.
 
 ## Layout and debugging
 

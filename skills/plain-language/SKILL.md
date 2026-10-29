@@ -1,12 +1,12 @@
 ---
 name: plain-language
 disable-model-invocation: true
-description: "Shorten and clarify text in plain language while preserving its exact meaning. Use when text is too long, jargon-dense, or overwrought for its reader — specs, instructions, docs, or UI copy."
+description: "Shorten and clarify text in plain language while preserving its exact meaning. Use when text is too long, jargon-dense, or overwrought for its reader, such as specs, instructions, docs, or UI copy."
 ---
 
 # Plain Language
 
-From [ASD-STE100 — Simplified Technical English, Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf), Part 1, §§4 and 9:
+From [ASD-STE100, Simplified Technical English, Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf), Part 1, §§4 and 9:
 
 > Rule 4.1 Write short and clear sentences.
 
@@ -16,4 +16,4 @@ From [ASD-STE100 — Simplified Technical English, Issue 9](https://www.asd-ste1
 
 > Rule 9.4 When you select terminology or wording, always use a consistent style.
 
-Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty — never trade meaning for word count. Leave already-tight sentences alone.
+Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty; never trade meaning for word count. Leave already-tight sentences alone.

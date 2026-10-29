@@ -1,7 +1,7 @@
 ---
 name: slim
 disable-model-invocation: true
-description: "Simplify an artifact from the design down — a smaller decomposition, a smaller replacement, or a measured share of removable parts. Use when something is bloated: slim it, cut it down, simplify it, or minimize a failing repro."
+description: "Simplify an artifact from the design down: a smaller decomposition, a smaller replacement, or a measured share of removable parts. Use when something is bloated: slim it, cut it down, simplify it, or minimize a failing repro."
 ---
 
 # Slim
@@ -20,13 +20,13 @@ Separate essential from accidental complexity ([Brooks, No Silver Bullet](https:
 
 Before cutting an abstraction, extension seam, or branch, reconstruct *why* it was put there ([Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence), G. K. Chesterton, *The Thing*, 1929): whenever a cut narrows capability, removes a deliberate seam, or touches ambiguous intent, synchronize with the user first.
 
-## The spine
+## The procedure
 
-Lock down the oracle — the check that decides whether the artifact still fulfills its promise ([Barr et al., The Oracle Problem in Software Testing](https://doi.org/10.1109/TSE.2014.2372785), §6; [value engineering](https://en.wikipedia.org/wiki/Value_engineering)) — plus the counting unit and baseline commit before the first cut. Delete a candidate part, run the oracle, keep passing cuts (and strip their orphaned tests, configs, adapters, fixtures, and docs), revert failing cuts, and flag unexercised parts as untested rather than removable.
+Lock down the oracle, the check that decides whether the artifact still fulfills its promise ([Barr et al., The Oracle Problem in Software Testing](https://doi.org/10.1109/TSE.2014.2372785), §6; [value engineering](https://en.wikipedia.org/wiki/Value_engineering)), plus the counting unit and baseline commit before the first cut. Delete a candidate part, run the oracle, keep passing cuts (and strip their orphaned tests, configs, adapters, fixtures, and docs), revert failing cuts, and flag unexercised parts as untested rather than removable.
 
 Never weaken the oracle (specification gaming), never leave scope, and if no trustworthy oracle exists, stop and say so.
 
-## Mode A — measured share
+## Mode A: measured share
 
 Halve candidate sets rather than cutting one by one, reporting the result as a proven lower bound because greedy halving lands in a local minimum ([Zeller and Hildebrandt, ddmin](https://doi.org/10.1109/32.988498)); on nested structures, strip coarsest to finest ([Misherghi and Su, HDD](https://www.cs.ucdavis.edu/~su/publications/icse06-hdd.pdf)):
 
@@ -36,6 +36,6 @@ Halve candidate sets rather than cutting one by one, reporting the result as a p
 
 When entry points are unknown, delete everything and restore until green. Report a graduated table (zero-loss removable share first, then optional-feature trade-offs for the owner to decide) with commands, oracle, untested parts, surviving core, and failed cuts.
 
-## Mode B — smaller replacement
+## Mode B: smaller replacement
 
-List required behavior, constraints, scope, and intended seams (asking the user on ambiguity); measure the baseline, sketch a clean-sheet replacement, and challenge every layer, dependency, state field, and branch across full lifecycle cost. Drop dominated options, surface real trade-offs without invented weights, keep only proven simplifications within scope, and stop when returns diminish ([John Danaher, Lex Fridman Podcast #182](https://lexfridman.com/john-danaher/)) — let the fixed oracle, not the focusing illusion, judge the win ([Daniel Kahneman, Lex Fridman Podcast #65](https://lexfridman.com/daniel-kahneman/)).
+List required behavior, constraints, scope, and intended seams (asking the user on ambiguity); measure the baseline, sketch a clean-sheet replacement, and challenge every layer, dependency, state field, and branch across full lifecycle cost. Drop dominated options, surface real trade-offs without invented weights, keep only proven simplifications within scope, and stop when returns diminish ([John Danaher, Lex Fridman Podcast #182](https://lexfridman.com/john-danaher/)); let the fixed oracle, not the focusing illusion, judge the win ([Daniel Kahneman, Lex Fridman Podcast #65](https://lexfridman.com/daniel-kahneman/)).

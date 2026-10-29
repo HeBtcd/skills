@@ -14,12 +14,12 @@ Named after [Gabarro and Kotter's Managing Your Boss](https://hbr.org/2005/01/ma
 
 ## What the report carries
 
-1. **Outcome first** — what changed and the proof, with file or commit links; never a command log.
-2. **Plain mechanism** — define unavoidable terms in a short clause or state what they do.
-3. **Verified vs believed** — separate tool/test proof from assumptions, and proposed/written/tested/signed-off states.
-4. **Named gaps** — call out anything you cannot explain simply, or close it first.
+1. **Outcome first**: what changed and the proof, with file or commit links; never a command log.
+2. **Plain mechanism**: define unavoidable terms in a short clause or state what they do.
+3. **Verified vs believed**: separate tool/test proof from assumptions, and proposed/written/tested/signed-off states.
+4. **Named gaps**: call out anything you cannot explain simply, or close it first.
 
-Account for every deliverable; label partial work with what is missing and the next step, and state the denominator of any percentage. Restore context briefly — goal, constraints, key choices, what the result unlocks — organized around what the delegator decides or uses next, with direct links to artifacts and outputs.
+Account for every deliverable; label partial work with what is missing and the next step, and state the denominator of any percentage. Restore context briefly (goal, constraints, key choices, what the result unlocks), organized around what the delegator decides or uses next, with direct links to artifacts and outputs.
 
 ## Interrupt, escalate, or answer review
 

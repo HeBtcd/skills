@@ -12,7 +12,7 @@ Coined by Yaron Minsky; [Wlaschin, Designing with types](https://fsharpforfunand
 
 > All three cases are explicitly represented, and the fourth possible case [...] is not allowed.
 
-Stacking independent optional fields or booleans (coined: flag-stacking) leaves illegal combinations constructible. Model domains with algebraic data types — sum and product types ([Haskell 2010 Report](https://www.haskell.org/onlinereport/haskell2010/haskellch4.html), §4.2.1) — exhaustive pattern matching, total functions, and parametric polymorphism; parse into precise types once at the boundary.
+Stacking independent optional fields or booleans (coined: flag-stacking) leaves illegal combinations constructible. Model domains with algebraic data types (sum and product types, [Haskell 2010 Report](https://www.haskell.org/onlinereport/haskell2010/haskellch4.html) §4.2.1), exhaustive pattern matching, total functions, and parametric polymorphism; parse into precise types once at the boundary.
 
 ## Data shape dictates function shape
 
