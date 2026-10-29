@@ -1,10 +1,10 @@
 ---
-name: skill-creator
+name: hebtcd-skill-creator
 disable-model-invocation: true
 description: "Write or refactor a Skill. Use when creating, splitting, renaming or pruning one."
 ---
 
-# Skill Creator
+# Hebtcd Skill Creator
 
 ## Earn the Skill
 
@@ -24,7 +24,9 @@ A **Thing** is a method or concept with an established name and checkable source
 
 ## Frontmatter, invocation, and routing
 
-Every `SKILL.md` starts with `name` (matching the folder in `kebab-case`), `description` (what it does, when it fires, and user trigger phrases — tight, since it loads on every turn), and `disable-model-invocation` ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
+A Skill is a `kebab-case` folder holding one `SKILL.md` file with one `# Title` heading.
+
+Every `SKILL.md` starts with `name` (matching the folder), `description` (what it does, when it fires, and user trigger phrases — tight, since it loads on every turn), and `disable-model-invocation` ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
 
 > the description field is not a summary, it's a description of when to trigger this skill.
 
@@ -32,19 +34,22 @@ Every `SKILL.md` starts with `name` (matching the folder in `kebab-case`), `desc
 
 Set `disable-model-invocation: false` only when all three hold: (1) silent failure mode, (2) narrow trigger moment, and (3) zero extra conversation turns. Every other Skill sets `true`.
 
-## Naming, quotes, and locators
+## Naming
 
 Search existing practice before naming. Use a broad discipline name only when that single umbrella covers every Thing inside; when combining peer Things, use a natural phrase for the moment of need and keep individual technical terms inside the body as sourced anchors. Provenance lives on the Skill: spoken phrases in `description`, borrowed titles cited in `SKILL.md`, and new names marked `coined`.
 
-Link each mechanism to its primary source (adding a chapter, section, page, or timestamp on long sources):
-- **Block quote (`>`)** verbatim when original wording carries the rule, marking omissions with `[...]`. Put the link in the lead-in; consecutive quotes from the same source inherit it.
+## Quotes and locators
+
+Link each mechanism to its primary source, adding a chapter, section, page, or timestamp on long sources:
+
+- **Block quote (`>`)** verbatim when the original wording carries the rule, marking omissions with `[...]`. Put the link in the lead-in; consecutive quotes from the same source inherit it.
 - **Locator link** on the concept words (`[Bates's berrypicking](url)`) or a compact end-of-sentence parenthetical (`([Author, Title](url), section/year)`) when only the mechanism matters; use last names for academics, org names for standards, and full names for podcast guests (`[Guest, Lex Fridman Podcast #NNN](url)`).
 
 Write connecting prose only for gaps the quotes leave, and write it thin: a sentence that can be deleted without losing a mechanism is slop.
 
 ## Give information, not marching orders
 
-State the goal, failure modes, and constraints rather than a rigid script ([Anthropic, Lessons from building Claude Code: How we use skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)):
+State the goal, failure modes, and constraints rather than a rigid script ([Anthropic, Lessons from building Claude Code: How we use skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills)):
 
 > Give Claude the information it needs, but give it the flexibility to adapt to the situation.
 
@@ -54,15 +59,15 @@ Add rules only for observed failures ([David Heinemeier Hansson relaying Claude 
 
 Destructive or normalizing instructions carry a fence — [Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence): reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open scar lists under a falsifiable test, not closed taxonomies; when a Skill could be over-applied, state what it is not in one line.
 
-## Layout, debugging, and verification
+Never name a sibling Skill or outside tool — describe the behavior directly so the folder works copied alone.
+
+## Layout and debugging
 
 Keep everything in `SKILL.md` until it outgrows a single read ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
 
 > Progressive disclosure is the core design principle that makes Agent Skills flexible and scalable.
 
 > When the SKILL.md file becomes unwieldy, split its content into separate files and reference them.
-
-Never name a sibling Skill or outside tool — describe the behavior directly so the folder works copied alone. On rename, split, or retirement, update `name`, any index, and every `grep` match across the repo.
 
 Debug against the model on real tasks ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills); [Amanda Askell on prompt engineering, Lex Fridman Podcast #452](https://lexfridman.com/dario-amodei-transcript/), chapters Talking to Claude and Prompt engineering):
 
@@ -76,4 +81,6 @@ Debug against the model on real tasks ([Anthropic, Equipping agents for the real
 
 > What could I have said that would make you not make that error? Write that out as an instruction
 
-Before finishing, fetch each linked source and diff every block quote in `SKILL.md` against the original.
+## Sync and verification
+
+On add, rename, split, or retirement, update `name`, every index the collection keeps (each index entry carrying the same trigger wording as the `description`), and every `grep` match; run the collection's validator when it ships one. Before finishing, fetch each linked source and diff every block quote in `SKILL.md` against the original.

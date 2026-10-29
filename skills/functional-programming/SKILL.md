@@ -1,7 +1,7 @@
 ---
 name: functional-programming
 disable-model-invocation: true
-description: "Functional programming design: model domains with algebraic data types so invalid states cannot be constructed, build pipelines from small pure functions over immutable values, keep side effects in a thin outer shell, and refactor by equational reasoning."
+description: "Functional programming design: model domains with algebraic data types so invalid states cannot be constructed, build pipelines from small pure functions over immutable values, keep side effects in a thin outer shell, and refactor by equational reasoning. Use when modeling a domain, untangling state and branching, or refactoring logic toward provable correctness."
 ---
 
 # Functional Programming
