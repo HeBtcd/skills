@@ -16,4 +16,13 @@ From [ASD-STE100, Simplified Technical English, Issue 9](https://www.asd-ste100.
 
 > Rule 9.4 When you select terminology or wording, always use a consistent style.
 
+From [Orwell, Politics and the English Language](https://www.orwell.ru/library/essays/politics/english/e_polit):
+
+> 1. Never use a metaphor, simile, or other figure of speech which you are used to seeing in print.
+> 2. Never use a long word where a short one will do.
+> 3. If it is possible to cut a word out, always cut it out.
+> 4. Never use the passive where you can use the active.
+> 5. Never use a foreign phrase, a scientific word, or a jargon word if you can think of an everyday English equivalent.
+> 6. Break any of these rules sooner than say anything outright barbarous.
+
 Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty; never trade meaning for word count. Leave already-tight sentences alone. When the source text's meaning is missing or ambiguous, name the gap and sync with the user instead of guessing.

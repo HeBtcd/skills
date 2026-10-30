@@ -28,9 +28,27 @@ From [Grice, Logic and Conversation](https://www.sfu.ca/~jeffpell/Cogs300/GriceL
 
 > Make your conversational contribution such as is required, at the stage at which it occurs, by the accepted purpose or direction of the talk exchange in which you are engaged.
 
+> Make your contribution as informative as is required (for the current purposes of the exchange).
+
 > Do not make your contribution more informative than is required.
 
+> Try to make your contribution one that is true.
+
+> Do not say what you believe to be false.
+
 > Do not say that for which you lack adequate evidence.
+
+> Be relevant.
+
+> Be perspicuous.
+
+> Avoid obscurity of expression.
+
+> Avoid ambiguity.
+
+> Be brief (avoid unnecessary prolixity).
+
+> Be orderly.
 
 > A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts. This requires not that the writer make all his sentences short, or that he avoid all detail and treat his subjects only in outline, but that he make every word tell.
 
