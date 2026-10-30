@@ -16,4 +16,4 @@ From [ASD-STE100, Simplified Technical English, Issue 9](https://www.asd-ste100.
 
 > Rule 9.4 When you select terminology or wording, always use a consistent style.
 
-Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty; never trade meaning for word count. Leave already-tight sentences alone.
+Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty; never trade meaning for word count. Leave already-tight sentences alone. When the source text's meaning is missing or ambiguous, name the gap and sync with the user instead of guessing.

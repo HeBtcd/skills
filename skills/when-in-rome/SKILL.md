@@ -12,4 +12,4 @@ Match local convention and depart only with a stated reason ([PEP 8](https://pep
 
 Check codified project rules and linter configs, then find the closest existing implementations in the same layer. Copy their design decisions (naming, file placement, error propagation, test setup, helpers, comment assumptions), not surface literals. If no prior pattern exists, flag that you are introducing a new one.
 
-When eras conflict, prefer the same module over a distant one, newer over legacy, and common over one-off; name the exemplar you modeled on, and call out any deliberate departure with its reason.
+When eras conflict, prefer the same module over a distant one, newer over legacy, and common over one-off; name the exemplar you modeled on, and call out any deliberate departure with its reason. When conventions conflict beyond these preferences, name the gap and sync with the user instead of guessing.

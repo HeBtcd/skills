@@ -26,7 +26,7 @@ A **Thing** is a method or concept with an established name and checkable source
 
 A Skill is a `kebab-case` folder holding one `SKILL.md` file with one `# Title` heading.
 
-Every `SKILL.md` starts with `name` (matching the folder), `description` (what it does, when it fires, and user trigger phrases, tight since it loads on every turn), and `disable-model-invocation` ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
+Every `SKILL.md` starts with `name` (matching the folder), `disable-model-invocation`, and `description` (what it does, when it fires, and user trigger phrases, tight since it loads on every turn) ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
 
 > the description field is not a summary, it's a description of when to trigger this skill.
 
@@ -61,6 +61,8 @@ Destructive or normalizing instructions carry a fence, [Chesterton's fence](http
 
 Never name a sibling Skill or outside tool; describe the behavior directly so the folder works copied alone.
 
+A Skill that works from information carries the sync state: when what it needs is missing or conflicting, it names the gap and syncs with the user instead of guessing.
+
 ## Layout and debugging
 
 Keep everything in `SKILL.md` until it outgrows a single read ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
@@ -84,3 +86,5 @@ Debug against the model on real tasks ([Anthropic, Equipping agents for the real
 ## Sync and verification
 
 On add, rename, split, or retirement, update `name`, every index the collection keeps (each index entry carrying the same trigger wording as the `description`), and every `grep` match; run the collection's validator when it ships one. Before finishing, fetch each linked source and diff every block quote in `SKILL.md` against the original.
+
+When this file's conventions drift from stock Skills, surface the drift and confirm the retrofit before editing stock.

@@ -10,6 +10,10 @@ Run the checks the moment calls for; output the cleaned reply, or the audit brea
 
 ## 1. Real position, not straw man
 
+From [IEP, Fallacies, Straw Man](https://iep.utm.edu/fallacy/#StrawMan):
+
+> Your reasoning contains the Straw Man Fallacy whenever you attribute an easily refuted position to your opponent, one that the opponent would not endorse, and then proceed to attack the easily refuted position (the straw man) believing you have thereby undermined the real man, the opponent’s actual position.
+
 From [Walton, Methods of Argumentation, ch. 9](https://doi.org/10.1017/CBO9781139600187.009):
 
 > For it is a rule of rational argumentation that before you criticize or refute another party's view in a critical discussion, you should be sure that the view you are attacking actually represents the other party's position.

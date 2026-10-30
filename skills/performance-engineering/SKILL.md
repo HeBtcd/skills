@@ -10,7 +10,7 @@ Ground optimization in a cost model and measurements ([Brunnert et al., Performa
 
 Pin down the workload, input scale, hardware, budget (latency, throughput, memory), and invariants first. Measure before guessing; separate back-of-the-envelope estimates from measurements, and average cost from tail cost. Optimize mechanisms (memory layout, locality, allocations, thread coordination) and count full-system cost when work shifts across paths. Preserve ownership, lifetimes, and reentrancy when introducing zero-copy views or pools.
 
-Benchmark baseline and candidate under identical conditions. Call a change a strict win only when it improves a target metric and regresses none; trade-offs on the [Pareto](https://en.wikipedia.org/wiki/Pareto_efficiency) frontier belong to the user, and behavior changes are reported separately. Treat competitor numbers as data points, not ceilings, and use automated benchmark loops over large tuning spaces ([David Heinemeier Hansson on the sub-one-minute install, Lex Fridman Podcast #501](https://lexfridman.com/dhh-2-transcript/)).
+Benchmark baseline and candidate under identical conditions. Call a change a strict win only when it improves a target metric and regresses none; trade-offs on the [Pareto](https://en.wikipedia.org/wiki/Pareto_efficiency) frontier belong to the user, and behavior changes are reported separately. Treat competitor numbers as data points, not ceilings, and use automated benchmark loops over large tuning spaces ([David Heinemeier Hansson on the sub-one-minute install, Lex Fridman Podcast #501](https://lexfridman.com/dhh-2-transcript/)). When the workload data the model needs is missing or conflicting, name the gap and sync with the user instead of guessing.
 
 ## Heap allocations
 
