@@ -14,6 +14,10 @@ Named after [Gabarro and Kotter's Managing Your Boss](https://hbr.org/2005/01/ma
 
 ## What the report carries
 
+Frame the outcome in the delegator's domain terms (what users get, what it costs, what risk it closes, what decision it unlocks), not implementation names ([Nielsen, Match Between the System and the Real World](https://www.nngroup.com/articles/match-system-real-world/)):
+
+> The system should speak the users' language, with words, phrases, and concepts familiar to the user, rather than system-oriented terms.
+
 1. **Outcome first**: what changed and the proof, with file or commit links; never a command log.
 2. **Plain mechanism**: define unavoidable terms in a short clause or state what they do.
 3. **Verified vs believed**: separate tool/test proof from assumptions, and proposed/written/tested/signed-off states.
