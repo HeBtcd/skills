@@ -10,6 +10,8 @@ Layer automated checks, fresh-context review, repo rules, human sign-off, and fa
 
 > We think "did a human read the code?" is an imprecise proxy for "what could go wrong with this change, and which check—automated or human—is the right one to catch it?"
 
+The shape is older than agents: [Fagan inspection](https://doi.org/10.1147/sj.153.0258) (IBM Systems Journal 15(3), 1976) — defined roles, a checklist of defect classes, and the rule that review finds faults rather than fixing them. Its human half is [egoless programming](https://en.wikipedia.org/wiki/The_Psychology_of_Computer_Programming) (Weinberg, 1971): review the artifact, not the author.
+
 ## Machine checks and fresh-context passes
 
 Require actual command output (tests, build, visual diff), then review the diff in a fresh context separate from the author session. Reject specification gaming: deleting, skipping, or weakening tests, assertions, lints, or type/permission checks to reach green; edit a test only when its old assertion was provably wrong.

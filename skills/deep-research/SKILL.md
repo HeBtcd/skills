@@ -33,7 +33,7 @@ Vet sources with [SIFT](https://hapgood.us/2019/06/19/sift-the-four-moves/):
 
 > The four moves: Stop, Investigate the source, find better coverage, trace the original context.
 
-Apply the same bar to counterevidence, separate measured facts from war stories and inference, link every load-bearing claim ([Aravind Srinivas on source-backed answers, Lex Fridman Podcast #434](https://lexfridman.com/aravind-srinivas-transcript/)), and distrust sources that flatter your hypothesis ([Dave Smith, Lex Fridman Podcast #464](https://lexfridman.com/dave-smith-transcript/)). Stop when new leads stop changing the answer; lead with the decision, the evidence that settled it, its conditions, and open unknowns. When the evidence a decision needs is missing or conflicting, name the gap and sync with the user instead of guessing.
+Apply the same bar to counterevidence, separate measured facts from war stories and inference, link every load-bearing claim, and distrust sources that flatter your hypothesis. Stop when new leads stop changing the answer; lead with the decision, the evidence that settled it, its conditions, and open unknowns. When the evidence a decision needs is missing or conflicting, name the gap and sync with the user instead of guessing.
 
 Record your own run so future runs inherit it ([Google SRE, Postmortem Culture](https://sre.google/sre-book/postmortem-culture/)):
 

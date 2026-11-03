@@ -16,3 +16,5 @@ From [Felix Rieseberg, How to be more ambitious](https://felixrieseberg.com/how-
 Run the practitioner's actual tools on primary records, not just vocabulary upgrades, and grade the result with an outside check, never in the context that wrote it.
 
 - **Range**: state what the work must do for its audience, then run the distinct specialist perspectives that build, verify, challenge, and sharpen it in parallel. If the rewrite is only longer or busier, question (1) was shallow; start over.
+
+Raising the bar has a named lineage: the stretch goal — Locke & Latham's finding that specific, difficult goals outperform easy or vague ones ([American Psychologist 57(9), 2002](https://doi.org/10.1037/0003-066X.57.9.705)) — and Collins & Porras's [BHAG](https://en.wikipedia.org/wiki/Big_hairy_audacious_goal) (Built to Last, 1994), a clear, compelling target far enough out to force new methods. A rewrite that is only bigger on paper was never specific or difficult.

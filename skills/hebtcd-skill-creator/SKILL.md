@@ -55,7 +55,7 @@ State the goal, failure modes, and constraints rather than a rigid script ([Anth
 
 > The highest-signal content in any skill is the Gotchas section. These sections should be built up from common failure points that Claude runs into when using your skill.
 
-Add rules only for observed failures ([David Heinemeier Hansson relaying Claude Code's Boris, Lex Fridman Podcast #501](https://lexfridman.com/dhh-2-transcript/)), and extract invariant mechanisms rather than incidental surface (rhetorical numbers, single-domain examples, repo file names, industry quirks).
+Add rules only for observed failures, and extract invariant mechanisms rather than incidental surface (rhetorical numbers, single-domain examples, repo file names, industry quirks).
 
 Destructive or normalizing instructions carry a fence, [Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence): reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open lists under a falsifiable test, not closed taxonomies; when a Skill could be over-applied, state what it is not in one line.
 

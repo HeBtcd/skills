@@ -14,6 +14,12 @@ Coined by Yaron Minsky; [Wlaschin, Designing with types](https://fsharpforfunand
 
 Stacking independent optional fields or booleans (coined: flag-stacking) leaves illegal combinations constructible. Model domains with algebraic data types (sum and product types, [Haskell 2010 Report](https://www.haskell.org/onlinereport/haskell2010/haskellch4.html) §4.2.1), exhaustive pattern matching, total functions, and parametric polymorphism; parse into precise types once at the boundary.
 
+## Model it in Haskell first
+
+Type-driven development ([Brady, Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris), Manning 2017): write the type first as an executable plan, then implement to make the typechecker discharge it.
+
+Model the domain in Haskell — ADTs for variants, total functions for rules, exhaustive matching for coverage — and get it compiling before writing production code. The compiled model is the executable spec; port it preserving its types, so a divergence between model and code is a bug, not a style choice.
+
 ## Data shape dictates function shape
 
 From the [HtDP design recipe](https://htdp.org/2023-8-14/Book/part_one.html):

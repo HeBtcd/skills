@@ -37,4 +37,4 @@ From [Feynman, Cargo Cult Science](http://calteches.library.caltech.edu/51/2/Car
 
 > The first principle is that you must not fool yourself—and you are the easiest person to fool.
 
-Plain wording is not pretending the problem is simple ([Jordan Ellenberg, Lex Fridman Podcast #190](https://lexfridman.com/jordan-ellenberg/)), and a smooth explanation without verifiable substance leaves zero understanding ([Grant Sanderson on the Feynman effect, Lex Fridman Podcast #118](https://lexfridman.com/grant-sanderson-2/)).
+Plain wording is not pretending the problem is simple, and a smooth explanation without verifiable substance leaves zero understanding.

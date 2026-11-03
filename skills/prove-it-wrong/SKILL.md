@@ -14,7 +14,7 @@ From [Popper, Science: Conjectures and Refutations](https://archive.org/details/
 
 > A theory which is not refutable by any conceivable event is non-scientific. Irrefutability is not a virtue of a theory (as people often think) but a vice.
 
-State the claim sharply enough to name the concrete observation that would falsify it, then attack it with [Platt, Strong Inference](https://doi.org/10.1126/science.146.3642.347) (Science 1964) and [Chamberlin, The Method of Multiple Working Hypotheses](https://doi.org/10.1126/science.148.3671.754) (Science 1890, repr. 1965):
+State the claim sharply enough to name the concrete observation that would falsify it, then attack it with [Platt, Strong Inference](https://doi.org/10.1126/science.146.3642.347) (Science 1964):
 
 > Strong inference consists of applying the following steps to every problem in science, formally and explicitly and regularly:
 > 1) Devising alternative hypotheses;
@@ -23,8 +23,6 @@ State the claim sharply enough to name the concrete observation that would falsi
 > 4) Recycling the procedure, making subhypotheses or sequential hypotheses to refine the possibilities that remain [...]
 
 > Any conclusion that is not an exclusion is insecure and must be rechecked.
-
-> Love was long since represented as blind, and what is true in the personal realm is measurably true in the intellectual realm.
 
 Put rival hypotheses on the table and test where their predictions split. For universal claims ("all inputs, replays, or orderings"), encode the invariant (round-trip inversion, idempotency, conservation/monotonicity, authorization bounds, reference equivalence) and hunt counterexamples across the input space with property-based testing ([Claessen and Hughes, QuickCheck](https://doi.org/10.1145/351240.351266), ICFP 2000).
 
