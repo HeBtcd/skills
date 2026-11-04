@@ -26,6 +26,8 @@ Do not guard against hypothetical threats you cannot trigger concretely; expandi
 
 > Yagni only applies to capabilities built into the software to support a presumptive feature, it does not apply to effort to make the software easier to modify.
 
+The valve runs one way: YAGNI bans building for futures you cannot name; deferring a cost you can already name onto a future maintainer is reckless [technical debt](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html), not restraint.
+
 Pick the exception-safety level each failure path requires: basic, strong, or no-throw ([Abrahams, Exception-Safety in Generic Components](https://docs.cppalliance.org/user-guide/exception-safety.html)); fail visibly instead of swallowing errors into corrupt state ([Shore, Fail Fast](https://martinfowler.com/ieeeSoftware/failFast.pdf); [PEP 20](https://peps.python.org/pep-0020/)):
 
 > A system that fails fast does exactly the opposite: when a problem occurs, it fails immediately and visibly.
