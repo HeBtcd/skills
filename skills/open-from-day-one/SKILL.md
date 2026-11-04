@@ -20,7 +20,7 @@ Declare the class: **personal** (outlives the session and current machine), **ha
 
 ## Hidden dependencies
 
-- **Environment**: relative paths, declared prerequisites, dependencies declared and isolated with no assumed system tools ([12-factor II](https://www.12factor.net/dependencies)), backing services in config ([12-factor IV](https://12factor.net/backing-services)).
+- **Environment**: relative paths, no hardcoded absolute paths, declared prerequisites, dependencies declared and isolated with no assumed system tools ([12-factor II](https://www.12factor.net/dependencies)), backing services in config ([12-factor IV](https://12factor.net/backing-services)).
 - **Source completeness**: preferred form for modification ([GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html) Corresponding Source): generators, schemas, build scripts, never only generated or minified output.
 - **Context**: entry-point contract (purpose, prerequisites, build/test commands, license, scope, public vs internal boundary) verified by running it literally; decisions and *why* in commits and records.
 - **Residue**: strip one-off debris, redundant docs, dead branches, and caches, but version operational regeneration scripts ([Fogel, version everything](https://www.producingoss.com/en/technical-infrastructure.html)).

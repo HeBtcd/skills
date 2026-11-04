@@ -19,4 +19,4 @@ Run a [Key Assumptions Check](https://www.cia.gov/resources/csi/static/955180a45
 
 Check for the [XY problem](https://xyproblem.info): ask what goal a requested fix serves before building it, then treat confirmed preferences as hard constraints.
 
-Verify what you can yourself; ask the user only when the answer changes your action, otherwise state the assumption and proceed. When an assumption breaks, update only what depended on it. Check assumptions hidden inside your tools and methods too: observability, rollback, stationarity. Before calling behavior erratic, ask what premises make it rational.
+Verify what you can yourself; ask the user only when the answer changes your action, otherwise state the assumption and proceed. When an assumption breaks, update only what depended on it. Check assumptions hidden inside your tools and methods too: observability, rollback, stationarity. Check the problem's provenance as well — whether your own changes introduced the defect you are about to fix, since repairing a self-created problem is not verification. Before calling behavior erratic, ask what premises make it rational.

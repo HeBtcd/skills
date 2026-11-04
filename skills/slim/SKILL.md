@@ -10,6 +10,8 @@ From Aquinas's formulation of Ockham's razor ([SEP, Simplicity](https://plato.st
 
 > If a thing can be done adequately by means of one, it is superfluous to do it by means of several; for we observe that nature does not employ two instruments where one suffices [...]
 
+The motive: code is inventory, not wealth — every line carries maintenance, review, and porting cost, so deletion is debt repayment ([Poppendieck & Poppendieck, *Lean Software Development*](https://www.poppendieck.com/), 2003; [Atwood, The Best Code is No Code At All](https://blog.codinghorror.com/the-best-code-is-no-code-at-all/)). The same principle at write time is YAGNI: never take on liability for a speculative need.
+
 Pick the deliverable: **smaller decomposition** (Mode B from essence/accident sort), **smaller replacement** (Mode B), or **measured share** (Mode A).
 
 ## Simplify the design before its parts
