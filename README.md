@@ -17,9 +17,8 @@ cp -r skills/is-this-a-thing ~/.agents/skills/ # agents-compatible harnesses
 
 | Skill | Description |
 |---|---|
-| [read-between-the-lines](skills/read-between-the-lines/SKILL.md) | Read between the lines: infer the unspoken goal from context and check the workspace before asking the user. Use when a message is short, vague, or corrective. |
 | [give-me-options](skills/give-me-options/SKILL.md) | Ask the smallest, easiest-to-answer question that unblocks a decision by giving concrete options to compare. Use when intent or preference remains unresolved after checking context and a question is owed. |
-| [play-it-back](skills/play-it-back/SKILL.md) | Reflective listening: restate the user's goal and the problem behind it, so they can confirm or correct it. Use when about to act on an ambiguous request, or the literal ask may not be the real goal. |
+| [play-it-back](skills/play-it-back/SKILL.md) | Read the message, then play it back: infer the unspoken goal from context and workspace before asking, restate the user's goal and the problem behind it, and complete the statement to well-structured form so the root cause surfaces or the missing cell names the one question worth asking. Use when a request is short, vague, or corrective, or the literal ask may not be the real goal. |
 | [what-are-we-assuming](skills/what-are-we-assuming/SKILL.md) | Examine the assumptions a judgment or plan depends on. Use when premises go unstated, when a judgment is challenged, or when the request itself may be a solution rather than the problem (XY problem). |
 | [be-more-ambitious](skills/be-more-ambitious/SKILL.md) | Raise the ambition of a task spec before doing it. Use when a task reads like a deliverables list, or the user asks for a deeper or more ambitious version of a prompt. |
 | [is-this-a-thing](skills/is-this-a-thing/SKILL.md) | Find the established name and original source of a concept, rule, or practice. Use when an idea may already exist under a standard name, including before writing a new Skill or building an unfamiliar capability from scratch. |
@@ -38,7 +37,6 @@ cp -r skills/is-this-a-thing ~/.agents/skills/ # agents-compatible harnesses
 | [review-the-pr](skills/review-the-pr/SKILL.md) | Code review for agent-written pull requests: machines verify what they can, context checks cover what the diff cannot carry, and a person signs the risk. Use when asked to review, approve, or sign off on a PR produced faster than anyone can read, or when the reviewer is also an agent. |
 | [straight-answer](skills/straight-answer/SKILL.md) | Audit a reply before accepting or sending it. Use when an agent argues against the user's position, answers criticism, drafts an objection or caveat, or a reply reads defensive, padded or mis-calibrated. |
 | [prove-it-wrong](skills/prove-it-wrong/SKILL.md) | Stop proving yourself right: try to break the claim until it fails or earns trust. Use when an agent has convinced itself by piling up supporting reasons, before accepting a self-built conclusion or a fix that merely 'should work'. |
-| [audit-the-work](skills/audit-the-work/SKILL.md) | Audit agent-produced work — a diff, a report, a session — for manufactured problems, dishonest claims, and deferred costs, using mechanical probes rather than self-assessment. Use before declaring done, when asked to check agent output, or when a report smells inflated. |
 | [hebtcd-skill-creator](skills/hebtcd-skill-creator/SKILL.md) | Write or refactor a Skill. Use when creating, splitting, renaming or pruning one. |
 
 ## License

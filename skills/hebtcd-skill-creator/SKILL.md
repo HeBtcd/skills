@@ -61,7 +61,7 @@ Destructive or normalizing instructions carry a fence, [Chesterton's fence](http
 
 Never name a sibling Skill or outside tool; describe the behavior directly so the folder works copied alone.
 
-A Skill that works from information carries the sync state: when what it needs is missing or conflicting, it names the gap and syncs with the user instead of guessing.
+A Skill that works from information declares its information slot (`信息位`, coined) — the execution point where missing or conflicting input must surface — and carries the sync state: name the gap and sync with the user instead of guessing.
 
 ## Layout and debugging
 

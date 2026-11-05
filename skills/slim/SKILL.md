@@ -22,9 +22,13 @@ Separate essential from accidental complexity ([Brooks, No Silver Bullet](https:
 
 Before cutting an abstraction, extension seam, or branch, reconstruct *why* it was put there ([Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence), G. K. Chesterton, *The Thing*, 1929): whenever a cut narrows capability, removes a deliberate seam, or touches ambiguous intent, synchronize with the user first.
 
-## The procedure
+## Phase 1 — baseline, confirmed
 
-Lock down the oracle, the check that decides whether the artifact still fulfills its promise ([Barr et al., The Oracle Problem in Software Testing](https://doi.org/10.1109/TSE.2014.2372785), §6; [value engineering](https://en.wikipedia.org/wiki/Value_engineering)), plus the counting unit and baseline commit before the first cut. Delete a candidate part, run the oracle, keep passing cuts (and strip their orphaned tests, configs, adapters, fixtures, and docs), revert failing cuts, and flag unexercised parts as untested rather than removable.
+Establish what the artifact is for and pin its current behavior as the spec before the first cut — characterization tests (Feathers, *Working Effectively with Legacy Code*, 2004), the oracle — the check deciding whether the artifact still fulfills its promise ([Barr et al., The Oracle Problem in Software Testing](https://doi.org/10.1109/TSE.2014.2372785), §6; [value engineering](https://en.wikipedia.org/wiki/Value_engineering)) — plus the counting unit and baseline commit. What is load-bearing is a product decision: present the baseline to the owner and get sign-off before cutting.
+
+## Phase 2 — the procedure
+
+Delete a candidate part, run the oracle, keep passing cuts (and strip their orphaned tests, configs, adapters, fixtures, and docs), revert failing cuts, and flag unexercised parts as untested rather than removable. Resolve every inconsistency toward the side with no consumers (`coined: two-sided deletion`): an unimplemented claim nobody relies on is deleted, not built (redocumentation, Chikofsky & Cross 1990; code as design, Reeves 1992); orphaned code dies only after the consumer graph proves it dead.
 
 Never weaken the oracle (specification gaming), never leave scope, and if no trustworthy oracle exists, stop and say so.
 
