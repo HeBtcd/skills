@@ -9,6 +9,7 @@
   "repository": "https://github.com/HeBtcd/skills",
   "license": "MIT",
   "skills": [
+    "./skills/audit-the-work",
     "./skills/be-more-ambitious",
     "./skills/deep-research",
     "./skills/for-the-audience",
