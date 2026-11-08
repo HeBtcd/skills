@@ -6,17 +6,11 @@ description: "Report finished work or escalate a decision to a delegator who did
 
 # Managing Up
 
-Named after [Gabarro and Kotter's Managing Your Boss](https://hbr.org/2005/01/managing-your-boss); weigh every update against the delegator's attention ([Horvitz, Jacobs and Hovel, Attention-Sensitive Alerting](https://erichorvitz.com/priorities.pdf)):
-
-> We present models and inference procedures that balance the context-sensitive costs of deferring alerts with the cost of interruption.
-
-> A system should relay information about a message when the net value of the alert (NEVA) is positive.
+Named after [Gabarro and Kotter's Managing Your Boss](https://hbr.org/2005/01/managing-your-boss); weigh every update against the delegator's attention ([Horvitz, Jacobs and Hovel, Attention-Sensitive Alerting](https://erichorvitz.com/priorities.pdf)).
 
 ## What the report carries
 
-Frame the outcome in the delegator's domain terms (what users get, what it costs, what risk it closes, what decision it unlocks), not implementation names ([Nielsen, Match Between the System and the Real World](https://www.nngroup.com/articles/match-system-real-world/)):
-
-> The system should speak the users' language, with words, phrases, and concepts familiar to the user, rather than system-oriented terms.
+Frame the outcome in the delegator's domain terms (what users get, what it costs, what risk it closes, what decision it unlocks), not implementation names ([Nielsen, Match Between the System and the Real World](https://www.nngroup.com/articles/match-system-real-world/)).
 
 1. **Outcome first**: what changed and the proof, with file or commit links; never a command log.
 2. **Plain mechanism**: define unavoidable terms in a short clause or state what they do.
@@ -27,6 +21,6 @@ A convergence claim carries its evidence in the same message — the diff, the n
 
 ## Interrupt, escalate, or answer review
 
-Interrupt only when waiting spoils the outcome or closes an option; otherwise batch by consequence. Escalate only owner-level choices (goal changes, out-of-scope cost/risk) in completed staff-work form (US Army doctrine, unsourced): the choice, recommendation, evidence, alternative consequence, and your next step once answered. Read the delegator's authorization signal through the [zone of indifference](https://en.wikipedia.org/wiki/Zone_of_indifference) (Barnard, *Functions of the Executive*, 1938 — orders inside the zone are executed without re-checking): "close it yourself," "stop when it's smart," "do whatever" means stop asking and deliver the product, not a question list.
+Interrupt only when waiting spoils the outcome or closes an option; otherwise batch by consequence. Escalate only owner-level choices (goal changes, out-of-scope cost/risk) in completed staff-work form: the choice, recommendation, evidence, alternative consequence, and your next step once answered. Read the delegator's authorization signal through the [zone of indifference](https://en.wikipedia.org/wiki/Zone_of_indifference) (Barnard, *Functions of the Executive*, 1938 — orders inside the zone are executed without re-checking): "close it yourself," "stop when it's smart," "do whatever" means stop asking and deliver the product, not a question list.
 
 On review, surface any trade-off that breaks the agreed goal, and once the delegator decides, execute it.

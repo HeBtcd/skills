@@ -1,12 +1,10 @@
 ---
 name: performance-engineering
 disable-model-invocation: true
-description: "Workload cost modeling, profiling, and optimization. Use when something is too slow or allocation-heavy, when a workload's cost must be modeled, or when a claimed speedup needs proof."
+description: "Model a workload's cost, profile it, and prove claimed speedups. Use when something is too slow or allocation-heavy, when a workload's cost must be modeled, or when a claimed speedup needs proof."
 ---
 
 # Performance Engineering
-
-Ground optimization in a cost model and measurements.
 
 Pin down the workload, input scale, hardware, budget (latency, throughput, memory), and invariants first. Measure before guessing; separate back-of-the-envelope estimates from measurements, and average cost from tail cost. Optimize mechanisms (memory layout, locality, allocations, thread coordination) and count full-system cost when work shifts across paths; bound any claimed gain by [Amdahl's law](https://doi.org/10.1145/1465482.1465560): optimizing a fraction p of the workload caps end-to-end speedup at 1/(1-p). Preserve ownership, lifetimes, and reentrancy when introducing zero-copy views or pools.
 

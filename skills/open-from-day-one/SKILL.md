@@ -6,11 +6,7 @@ description: "Keep a repo or artifact ready to go public or change hands at any 
 
 # Open From Day One
 
-Your process can stay private; the artifact must always be able to stand alone ([the twelve-factor app](https://12factor.net/config); [Fogel, Producing Open Source Software](https://producingoss.com/en/producingoss.html), Be Open From Day One):
-
-> A litmus test for whether an app has all config correctly factored out of the code is whether the codebase could be made open source at any moment, without compromising any credentials.
-
-> At each step in a project, programmers face a choice: to do that step in a manner compatible with a hypothetical future open-sourcing, or do it in a manner incompatible with open-sourcing.
+Your process can stay private; the artifact must always be able to stand alone — the litmus is whether the codebase could be made open source at any moment without compromising credentials ([the twelve-factor app](https://12factor.net/config); [Fogel, Producing Open Source Software](https://producingoss.com/en/producingoss.html), Be Open From Day One).
 
 ## The test and the class
 

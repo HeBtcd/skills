@@ -6,11 +6,7 @@ description: "Turn messy working materials into a self-contained document for a 
 
 # For the Audience
 
-Start from the [audience page of Google Technical Writing](https://developers.google.com/tech-writing/one/audience):
-
-> In other words, make sure your document provides the information that your audience needs but doesn't already have.
-
-The failure this guards against is the [curse of knowledge](https://doi.org/10.1086/261609) (Camerer, Loewenstein & Weber, JPE 97(5), 1989): knowing a thing makes you unable to simulate not knowing it, so a doc silently assumes the reader's missing facts. The counter-procedure is the field's own term, audience analysis — enumerate who reads it, what they already have, and what they need next.
+Run audience analysis ([Google Technical Writing, audience](https://developers.google.com/tech-writing/one/audience)): enumerate who reads it, what they already have, and what they need next — the failure it counters is the [curse of knowledge](https://doi.org/10.1086/261609) (JPE 97(5), 1989), a doc silently assuming the reader's missing facts.
 
 Reconstruct what is true today against actual code or output; when a later message corrects an earlier one, update only what that correction touches. Structure around the reader's path (prerequisites, inputs, steps, verification), keeping real caveats and never inventing requirements to fill a template.
 

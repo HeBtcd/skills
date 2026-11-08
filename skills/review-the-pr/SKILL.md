@@ -6,11 +6,7 @@ description: "Code review for agent-written pull requests: machines verify what 
 
 # Review the PR
 
-Layer automated checks, fresh-context review, repo rules, human sign-off, and fast rollback ([Anthropic, How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/), Oct 2026):
-
-> We think "did a human read the code?" is an imprecise proxy for "what could go wrong with this change, and which check—automated or human—is the right one to catch it?"
-
-The shape is older than agents: [Fagan inspection](https://doi.org/10.1147/sj.153.0258) (IBM Systems Journal 15(3), 1976) — defined roles, a checklist of defect classes, and the rule that review finds faults rather than fixing them. Its human half is [egoless programming](https://en.wikipedia.org/wiki/The_Psychology_of_Computer_Programming) (Weinberg, 1971): review the artifact, not the author.
+Layer automated checks, fresh-context review, repo rules, human sign-off, and fast rollback ([Anthropic, How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/), Oct 2026). Review finds faults, it does not fix them, and reviews the artifact, not the author ([Fagan inspection](https://doi.org/10.1147/sj.153.0258), IBM Systems Journal 15(3), 1976; [egoless programming](https://en.wikipedia.org/wiki/The_Psychology_of_Computer_Programming), Weinberg, 1971).
 
 ## Machine checks and fresh-context passes
 

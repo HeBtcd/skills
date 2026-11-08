@@ -15,7 +15,7 @@ Treat the conventional answer as one candidate to test.
 - **Field reports**: postmortems, incident reviews, experience reports, active repos' commit logs and issue trackers, carrying unpredicted failures, workarounds, and real cost ("does it hold up in practice?").
 - **Derivative write-ups**: secondhand summaries with the failures stripped out.
 
-The four classes instantiate an evidence hierarchy ordered by proximity to production — the external-validity axis (Campbell & Stanley, 1963; Garousi et al.'s grey-literature tiers, *IST* 106, 2019).
+Order the classes by proximity to production ([Campbell & Stanley, 1963; Garousi et al., *IST* 106, 2019](https://en.wikipedia.org/wiki/Grey_literature)).
 
 Answering a production question from official docs is a category error.
 

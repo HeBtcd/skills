@@ -8,8 +8,6 @@ description: "Examine the assumptions a judgment or plan depends on. Use when pr
 
 Run a [Key Assumptions Check](https://www.cia.gov/resources/csi/static/955180a45afe3f5013772c313b16face/Tradecraft-Primer-apr09.pdf) (CIA *Tradecraft Primer*, printed pages 7-9):
 
-> The goal is not to undermine or abandon key assumptions; rather, it is to make them explicit and identify what information or developments would demand rethinking them.
-
 > A four-step process will help analysts:
 >
 > 1. Review what the current analytic line on this issue appears to be; write it down for all to see.
