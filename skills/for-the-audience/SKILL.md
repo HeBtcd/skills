@@ -1,7 +1,7 @@
 ---
 name: for-the-audience
 disable-model-invocation: true
-description: "Turn messy working materials into a self-contained document written for the audience that was not in the room. Use when threads, notes, or review back-and-forth must become a document."
+description: "Turn messy working materials into a self-contained document for a reader who was not in the room — including a handoff to another agent or person with none of your context. Use when threads, notes, or review back-and-forth must become a document."
 ---
 
 # For the Audience
@@ -16,4 +16,4 @@ Reconstruct what is true today against actual code or output; when a later messa
 
 Fold lasting corrections into the text and delete the back-and-forth, dead ends, one-off instructions, and compliance-only filler (route tool-only blocks to configs, fixtures, or logs; keep "why not X" only when it changes reader action; put the build narrative in a separate report unless writing a retrospective).
 
-Verify from a newcomer's state using only the document and its links, flagging missing facts instead of guessing. Settle competing drafts by asking which reader the document serves, and test on a fresh reader when possible.
+Verify from a newcomer's state using only the document and its links — the reader's information set decides what gaps it can catch ([independent V&V](https://en.wikipedia.org/wiki/Independent_verification_and_validation): the assessor's technical independence means it never saw the implementation) — flagging missing facts instead of guessing. Settle competing drafts by asking which reader the document serves, test on a fresh reader when possible, and write it to outlive its authors.

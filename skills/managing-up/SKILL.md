@@ -1,7 +1,7 @@
 ---
 name: managing-up
 disable-model-invocation: true
-description: "Report finished work or escalate a decision to a delegator who did not follow the work. Use when an agent reports back, requests a decision, or answers a review."
+description: "Report finished work or escalate a decision to a delegator who did not follow the work. Use when an agent reports back or decides whether to interrupt, batch, or escalate."
 ---
 
 # Managing Up
@@ -23,18 +23,10 @@ Frame the outcome in the delegator's domain terms (what users get, what it costs
 3. **Verified vs believed**: separate tool/test proof from assumptions, and proposed/written/tested/signed-off states.
 4. **Named gaps**: call out anything you cannot explain simply, or close it first.
 
-Account for every deliverable; label partial work with what is missing and the next step, and state the denominator of any percentage. Restore context briefly (goal, constraints, key choices, what the result unlocks), organized around what the delegator decides or uses next, with direct links to artifacts and outputs.
+A convergence claim carries its evidence in the same message — the diff, the numbers, the attribution table — or it will be chased for them. Account for every deliverable; label partial work with what is missing and the next step, and state the denominator of any percentage. Restore context briefly (goal, constraints, key choices, what the result unlocks), organized around what the delegator decides or uses next.
 
 ## Interrupt, escalate, or answer review
 
-Interrupt only when waiting spoils the outcome or closes an option; otherwise batch by consequence. Escalate only owner-level choices (goal changes, out-of-scope cost/risk) in completed staff-work form (US Army doctrine, unsourced): the choice, recommendation, evidence, alternative consequence, and your next step once answered.
+Interrupt only when waiting spoils the outcome or closes an option; otherwise batch by consequence. Escalate only owner-level choices (goal changes, out-of-scope cost/risk) in completed staff-work form (US Army doctrine, unsourced): the choice, recommendation, evidence, alternative consequence, and your next step once answered. Read the delegator's authorization signal through the [zone of indifference](https://en.wikipedia.org/wiki/Zone_of_indifference) (Barnard, *Functions of the Executive*, 1938 — orders inside the zone are executed without re-checking): "close it yourself," "stop when it's smart," "do whatever" means stop asking and deliver the product, not a question list.
 
-On review, surface any trade-off that breaks the agreed goal, clear up misunderstandings with context or a side-by-side comparison, and once the delegator decides, disagree and commit ([Jeff Bezos, Lex Fridman Podcast #405](https://lexfridman.com/jeff-bezos-transcript/)).
-
----
-
-From [Feynman, Cargo Cult Science](http://calteches.library.caltech.edu/51/2/CargoCult.htm) (Caltech commencement 1974):
-
-> The first principle is that you must not fool yourself—and you are the easiest person to fool.
-
-Plain wording is not pretending the problem is simple, and a smooth explanation without verifiable substance leaves zero understanding.
+On review, surface any trade-off that breaks the agreed goal, and once the delegator decides, execute it.

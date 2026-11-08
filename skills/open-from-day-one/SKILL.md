@@ -16,7 +16,7 @@ Your process can stay private; the artifact must always be able to stand alone (
 
 Walk every lifecycle verb (discover, clone, build, run, understand, change, release, take over) as a different person in your roles within the repo's declared support envelope (OS, toolchain, network). Whatever fails is a hidden dependency on you; a declared operator input (API key, paid seat) with a documented default is not.
 
-Declare the class: **personal** (outlives the session and current machine), **handoff** (a stranger can build, run, change, release, take over), **public** (adds contribution path, security contact, release machinery), or **frozen** (use as-is). Every class bans irreversible dependencies from the first commit: secrets or personal data in history, personal-namespace publishing, murky contributor rights, missing license; keep reversible mess small.
+Declare who the artifact must outlive: only the session and machine it was built on, a stranger taking it over (build, run, change, release), a community contributing back (adds contribution path, security contact, release machinery), or no one (use as-is). Every class bans irreversible dependencies from the first commit: secrets or personal data in history, personal-namespace publishing, murky contributor rights, missing license; keep reversible mess small.
 
 ## Hidden dependencies
 
@@ -27,12 +27,10 @@ Declare the class: **personal** (outlives the session and current machine), **ha
 - **Legal surface**: full license file naming copyright holder ([Fogel, license quickstart](https://www.producingoss.com/en/license-quickstart.html)), compatible dependency licenses, per-asset coverage, clear trademark.
 - **Verification**: in-repo tests and fixtures passing against an external oracle (spec, golden data, reference impl), not circular self-assertions.
 - **Named good states**: versioned releases with human-readable notes ([OpenSSF criteria](https://www.bestpractices.dev/en/criteria)).
-- **Control plane**: registries, domains, CI, and org seats under project accounts; transferable merge/release rights; transfer bundle beyond `git push` (issues, releases, discussions); no lockfile dependencies on personal namespaces. Survivability is whether someone else can take over, which is what the "bus factor" measures, not standing headcount ([Avelino et al., ESEM 2019](https://arxiv.org/abs/1906.08058)).
+- **Control plane**: registries, domains, CI, and org seats under project accounts; transferable merge/release rights; transfer bundle beyond `git push` (issues, releases, discussions); no lockfile dependencies on personal namespaces. Survivability is whether someone else can take over ([bus factor](https://arxiv.org/abs/1906.08058), Avelino et al., ESEM 2019).
 - **Data custody**: datasets, weights, or corpora in project-controlled or content-addressed storage with stated license.
 
-Audit each dependency for decay (what rots and how it renews: vendoring/update tooling vs lockfiles). Community operation is a separate layer ([Fogel, Be Open From Day One, Not Day N](https://blog.opentechstrategies.com/2018/09/be-open-from-day-one/)):
-
-> you open source your code, not your developers' time.
+Audit each dependency for decay (what rots and how it renews: vendoring/update tooling vs lockfiles). Community operation is a separate layer ([Fogel, Be Open From Day One, Not Day N](https://blog.opentechstrategies.com/2018/09/be-open-from-day-one/)).
 
 ## Verify
 

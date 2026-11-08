@@ -25,4 +25,4 @@ From [Orwell, Politics and the English Language](https://www.orwell.ru/library/e
 > 5. Never use a foreign phrase, a scientific word, or a jargon word if you can think of an everyday English equivalent.
 > 6. Break any of these rules sooner than say anything outright barbarous.
 
-Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty; never trade meaning for word count. Leave already-tight sentences alone. When the source text's meaning is missing or ambiguous, name the gap and sync with the user instead of guessing.
+Keep articles, prepositions, and connectors needed to prevent ambiguity, and preserve every actor, action, object, condition, obligation level, degree, and uncertainty. Leave already-tight sentences alone. When the source text's meaning is missing or ambiguous, name the gap and sync with the user instead of guessing.

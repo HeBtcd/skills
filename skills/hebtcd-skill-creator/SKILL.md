@@ -14,13 +14,11 @@ Start from an observed model failure on a real task ([Anthropic, Equipping agent
 
 > A skill that restates what Claude would do by default adds context without adding value.
 
-> we noticed they cluster into nine categories. The best skills fit cleanly into one; the ones that try to do too much straddle several and confuse the agent.
-
 > Most of our best skills began as a few lines and a single gotcha, then got better because people kept adding to them as Claude hit new edge cases.
 
-Apply Ockham's razor, *entia praeter necessitatem non esse multiplicanda* ([SEP, Simplicity](https://plato.stanford.edu/entries/simplicity/)): one Skill per trigger moment; fold into an existing Skill when the moment is already owned, and before deleting an obsolete Skill, reconstruct the failure it was written for and confirm the successor covers it. Aim at the layer the failure lives in; polishing a mechanical loop fixes nothing when the missing piece is judgment.
+Apply the razor: one Skill per trigger moment; fold into an existing Skill when the moment is already owned — folding saves selection cost (decision time grows with option count, [Hick–Hyman law](https://en.wikipedia.org/wiki/Hick%27s_law)) but a merged wall adds reading cost (extraneous [cognitive load](https://en.wikipedia.org/wiki/Cognitive_load), Sweller), so a correct fold keeps the layered entry — and before deleting an obsolete Skill, reconstruct the failure it was written for and confirm the successor covers it. Aim at the layer the failure lives in; polishing a mechanical loop fixes nothing when the missing piece is judgment.
 
-A **Thing** is a method or concept with an established name and checkable source: keep its established name in `SKILL.md` for `grep`, never invent house jargon, and mark any unlinked well-known term `unsourced`.
+A **Thing** is a method or concept with an established name and checkable source: keep its established name in `SKILL.md` for `grep`, never invent house jargon, and mark any unlinked well-known term `unsourced` — counting each mechanism once across its aliases, hosts, and re-citations. A mechanism may be *described* in any skill that needs it but is *named and cited* in exactly one, its owner; other hosts describe the behavior without the name — that is what makes count-once compatible with never naming siblings.
 
 ## Frontmatter, invocation, and routing
 
@@ -36,7 +34,7 @@ Set `disable-model-invocation: false` only when all three hold: (1) silent failu
 
 ## Naming
 
-Search existing practice before naming. Use a broad discipline name only when that single umbrella covers every Thing inside; when combining peer Things, use a natural phrase for the moment of need and keep individual technical terms inside the body as sourced anchors. Provenance lives on the Skill: spoken phrases in `description`, borrowed titles cited in `SKILL.md`, and new names marked `coined`.
+Search existing practice before naming. Use a broad discipline name only when that single umbrella covers every Thing inside; when combining peer Things, use a natural phrase for the moment of need — the sentence you would say at the trigger moment, a short imperative or question rather than a mechanism name or noun pile — and keep individual technical terms inside the body as sourced anchors. Provenance lives on the Skill: spoken phrases in `description`, borrowed titles cited in `SKILL.md`, and new names marked `coined`.
 
 ## Quotes and locators
 
@@ -57,11 +55,11 @@ State the goal, failure modes, and constraints rather than a rigid script ([Anth
 
 Add rules only for observed failures, and extract invariant mechanisms rather than incidental surface (rhetorical numbers, single-domain examples, repo file names, industry quirks).
 
-Destructive or normalizing instructions carry a fence, [Chesterton's fence](https://en.wikipedia.org/wiki/Wikipedia:Chesterton%27s_fence): reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open lists under a falsifiable test, not closed taxonomies; when a Skill could be over-applied, state what it is not in one line.
+Destructive or normalizing instructions carry a fence: reconstruct why material was written before deleting, folding, or rewriting it, and leave the owner's calls (ambiguous cases, scope, taste, irreversible choices) to the owner. Enumerated lists are open lists under a falsifiable test, not closed taxonomies; a probe that reduces to "be honest" is dead — write its mechanically checkable form instead. When a Skill could be over-applied, state what it is not in one line.
 
 Never name a sibling Skill or outside tool; describe the behavior directly so the folder works copied alone.
 
-A Skill that works from information declares its information slot (`信息位`, coined) — the execution point where missing or conflicting input must surface — and carries the sync state: name the gap and sync with the user instead of guessing.
+A Skill that works from information declares its required slots — the inputs it cannot proceed without — and carries the sync state: an unfilled required slot triggers elicitation, never a guess (slot filling — Bobrow et al., GUS, *Artificial Intelligence* 8(2), 1977; reject option, Chow, IRE Trans. 1957).
 
 ## Layout and debugging
 
@@ -71,15 +69,13 @@ Keep everything in `SKILL.md` until it outgrows a single read ([Anthropic, Equip
 
 > When the SKILL.md file becomes unwieldy, split its content into separate files and reference them.
 
-Debug against the model on real tasks ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills); [Amanda Askell on prompt engineering, Lex Fridman Podcast #452](https://lexfridman.com/dario-amodei-transcript/), chapters Talking to Claude and Prompt engineering):
+Debug against the model on real tasks ([Anthropic, Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills); [Lex Fridman Podcast #452](https://lexfridman.com/dario-amodei-transcript/) — Amanda Askell segment, chapters Talking to Claude and Prompt engineering):
 
 > Monitor how Claude uses your skill in real scenarios and iterate based on observations: watch for unexpected trajectories or overreliance on certain contexts.
 
 > As you work on a task with Claude, ask Claude to capture its successful approaches and common mistakes into reusable context and code within a skill. If it goes off track when using a skill to complete a task, ask it to self-reflect on what went wrong. This process will help you discover what context Claude actually needs, instead of trying to anticipate it upfront.
 
 > I try and almost see myself from the position of the model and be like, what is the exact case that I would misunderstand or where I would just be like, I don't know what to do in this case.
-
-> try to have empathy for the model. Read what you wrote as if you were a kind of person just encountering this for the first time
 
 > What could I have said that would make you not make that error? Write that out as an instruction
 
