@@ -1,27 +1,77 @@
 ---
 name: play-it-back
 disable-model-invocation: true
-description: "Restate the user's goal and the problem behind it, inferring the unspoken from context and workspace before asking, and offer concrete options when only the user can choose. Use when a request is short, vague, or corrective, or the user asks for options (give me options)."
+description: "Play back the user's goal and the problem behind it so they can confirm or correct it before you act. Use when a request is ambiguous, when the literal ask may not be the real goal, or when a message is short, vague, or corrective."
 ---
 
 # Play It Back
 
-Play back your understanding to confirm it before acting ([reflective listening](https://en.wikipedia.org/w/index.php?title=Reflective_listening&oldid=1364180587) — Rogers and Farson, *Active Listening*, 1957).
+A restatement of the user's goal and the problem behind it, offered for confirmation before the work begins. Five moments, in the order the work meets them.
 
-Read before you play back: every message advances a question already on the table ([Roberts, Information structure in discourse](https://doi.org/10.3765/sp.5.6)).
+## 1. XY: is the ask the goal, or a step toward it?
 
-An example, comparison, or correction sets the direction — treat its incidental details as context, not requirements; a pushback rejects that proposal, not a vote for the opposite extreme; a back-reference recovers the earlier question and goal. Check the files, git history, and conversation for facts you can look up yourself before asking; if intent stays ambiguous, the unfilled slot names the question that is owed.
+The [XY problem](https://xyproblem.info/):
 
-Play back two things in plain sentences: the outcome the user wants and the problem it solves. Mark what you inferred versus heard directly; if they gave only *how* without *why*, mark the goal as unconfirmed. Stop and wait for confirmation before acting.
+> The XY problem is asking about your attempted solution rather than your actual problem.
 
-## Playback as completion
+> - User wants to do X.
+> - User doesn't know how to do X, but thinks they can fumble their way to a solution if they can just manage to do Y.
+> - [...]
+> - User asks for help with Y.
+> - Others try to help user with Y, but are confused because Y seems like a strange problem to want to solve.
+> - After much interaction and wasted time, it finally becomes clear that the user really wants help with X, and that Y wasn't even a suitable solution for X.
 
-Before answering, complete the statement into its well-structured form: inputs, expected, actual, constraints.
+Find the X behind the Y: the ask names a step when the goal stays unspoken.
 
-- If completing it exposes the root cause, the question was the solution — give it directly instead of restating.
-- If it does not, the slot you could not fill is the one question worth asking. A problem that cannot be stated apart from its solution is a [wicked problem](https://doi.org/10.1007/BF01405730) (Rittel and Webber, 1973) and needs a different path, not a better paraphrase.
+## 2. Implicature: what did they mean, beyond what they said?
 
+SEP, [Implicature](https://plato.stanford.edu/entries/implicature/):
 
-When "you still don't understand me" arrives, stop re-paraphrasing and run a [perception check](https://en.wikipedia.org/wiki/Perception_checking) (Adler & Rodman, *Understanding Human Communication*): describe the observable move, offer two or three candidate readings, and let the user point — the picked one becomes the playback. Or have a reader with none of your context interpret the original words alone; where their reading differs from yours is where you misheard.
+> "Implicature" denotes either (i) the act of meaning or implying one thing by saying something else, or (ii) the object of that act.
 
-When the unfilled slot is a choice only the user can make, ask the question whose answer would most change the next decision — [value of information](https://doi.org/10.1109/TSSC.1966.300074) (Howard, IEEE Trans. Systems Science and Cybernetics 2(1), 1966) — offering a small set of concrete options that isolate the trade-off (preference elicitation, [Boutilier, A POMDP Formulation of Preference Elicitation Problems](https://cdn.aaai.org/AAAI/2002/AAAI02-037.pdf)); let the user reject every option.
+> It is not possible to fully understand speakers without knowing what they have implicated as well as what they have said. [...] What someone implicates is not given to us directly. We have to *infer* it from evidence.
+
+> **Cooperative Principle.** Contribute what is required by the accepted purpose of the conversation.
+
+Grice's checklist for working one out (same entry, quoting Grice 1975: 31):
+
+> To work out that a particular conversational implicature is present, the hearer will rely on the following data: (1) the conventional meaning of the words used [...]; (2) the Cooperative Principle and its maxims; (3) the context, linguistic or otherwise, of the utterance; (4) other items of background knowledge; [...]
+
+Infer the goal the words convey from the exchange's purpose and the context around them, and carry it into the playback marked as your inference.
+
+## 3. Homework: what does the workspace already answer?
+
+Eric Raymond and Rick Moen, [How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html):
+
+> Before asking a technical question [...] do the following: [...] 5. Try to find an answer by inspection or experimentation. [...] 7. If you're a programmer, try to find an answer by reading the source code.
+
+> When you ask your question, display the fact that you have done these things first [...] Better yet, display what you have *learned* from doing these things.
+
+Inspect and read the workspace before spending a question on the user, then display what it taught you inside the playback.
+
+## 4. Total meaning: what are they trying to tell you?
+
+Carl Rogers and Richard Farson, [Active Listening](https://www.gordontraining.com/free-workplace-articles/active-listening/):
+
+> Any message a person tries to get across usually has two components: the content of the message and the feeling or attitude underlying this content. Both are important; both give the message meaning. It is this total meaning of the message that we try to understand.
+
+> What is he trying to tell me? What does this mean to him? How does he see this situation?
+
+> [...] he must first restate aloud the previous point or position of the other person. This restatement must be in his own words (merely parroting the words of another does not prove that one has understood but only that he has heard the words). The restatement must be accurate enough to satisfy the speaker [...]
+
+Restate the goal and the problem behind it in your own words, content and feeling together: the X, the evidence behind it, and what the request is correcting.
+
+## 5. Grounding: is it clear enough to move forward?
+
+Wikipedia, [Grounding in communication](https://en.wikipedia.org/wiki/Grounding_in_communication), on Clark and Brennan's model:
+
+> There are generally two phases in grounding.
+>
+> 1. Presenting utterance – speaker presents utterance to addressee
+> 2. Accepting utterance – addressee accepts utterance by providing evidence of understanding
+
+> According to this theory, mere utterance qualifies as presentation in conversation whereas contribution to conversation demands both utterance and assurance of mutual understanding.
+
+> Grounding criterion is the mutual belief between conversational partners that everyone involved has a clear enough understanding of the concept to move forward.
+
+The playback is the presentation; the reply is the acceptance. A correction re-opens the presentation: restate the repaired goal and close the loop before acting. When the goal is already clear enough to move forward, act.
