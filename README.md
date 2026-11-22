@@ -39,6 +39,7 @@ npx skills add HeBtcd/skills
 | [review-the-pr](skills/moments/review-the-pr/SKILL.md) | Reviewing a huge diff or sweeping a codebase for a defect class. |
 | [straight-answer](skills/moments/straight-answer/SKILL.md) | Stripping defensiveness and padding from a reply before sending. |
 | [prove-it-wrong](skills/moments/prove-it-wrong/SKILL.md) | Trying to falsify your own diagnosis or plan before trusting it. |
+| [axiomatize](skills/moments/axiomatize/SKILL.md) | Founding a project's principles, when a requirement or use case arrives that the principles must decide, or auditing an axiom set for holes, overlaps, contradictions, or axioms nothing checks. |
 | [hebtcd-skill-creator](skills/personal/hebtcd-skill-creator/SKILL.md) | Creating or restructuring a skill in this repo. |
 
 ## License

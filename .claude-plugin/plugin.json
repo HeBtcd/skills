@@ -9,6 +9,7 @@
   "repository": "https://github.com/HeBtcd/skills",
   "license": "MIT",
   "skills": [
+    "./skills/moments/axiomatize",
     "./skills/moments/deep-research",
     "./skills/moments/for-the-audience",
     "./skills/personal/hebtcd-skill-creator",
