@@ -38,6 +38,7 @@ npx skills add HeBtcd/skills
 | [prove-it-wrong](skills/moments/prove-it-wrong/SKILL.md) | Trying to falsify your own diagnosis or plan before trusting it. |
 | [axiomatize](skills/moments/axiomatize/SKILL.md) | Founding a project's principles from use-case coordinates and compiling axioms into invariants. |
 | [hebtcd-skill-creator](skills/personal/hebtcd-skill-creator/SKILL.md) | Creating or restructuring a skill in this repo. |
+| [roundtrip-harness](skills/roundtrip-harness/SKILL.md) | Non-invasive orthogonal verification harness and `assay` attestation gate for Figma-Unity Roundtrip. |
 
 ## License
 
