@@ -1,7 +1,7 @@
 ---
 name: hebtcd-skill-creator
 disable-model-invocation: true
-description: "Compose a Skill as an ordered basis of Things behind a trigger pointer, using Three-Rung Progressive Disclosure. Use when deciding whether a capability, recurring move, or named concept deserves a Skill of its own, or when an existing Skill's basis needs re-cutting."
+description: "Compose a Skill as an ordered basis of Things behind a trigger pointer. Use when deciding whether a capability or recurring move deserves a Skill of its own, or when an existing Skill's basis needs re-cutting."
 ---
 
 # Hebtcd Skill Creator
@@ -10,19 +10,17 @@ A Skill is a trigger pointer in front of an ordered basis of Things. Six moments
 
 ## Whether: is there a Thing here, and is it one Skill?
 
-Check for an existing project first ([Fogel](https://producingoss.com/en/getting-started.html)), run Shihipar's no-op test ([Lessons from building Claude Code](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)), and dig where agents actually struggle ([Anthropic](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)):
+Keep the established name for `grep` and link a checkable primary source; local transcripts and private files are not sources. Then run Shihipar's no-op test ([Lessons from building Claude Code](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)):
 
 > A skill that restates what Claude would do by default adds context without adding value.
 
-Keep the established name for `grep` and link a checkable primary source; local transcripts and private files are not sources.
-
 ## Pointer: the promise the trigger matches
 
-Write `description` as a positive trigger list, not a summary ([Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview); Pocock, [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md)):
+Write `description` as the spine compressed into one verb chain, then a positive trigger list ([Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)):
 
 > The pointer's _wording_, not its target, decides when the agent reaches the material, and how reliably.
 
-Front-load the leading word, give one trigger per distinct branch, cut synonyms and restatements of the body, and use `disable-model-invocation: true` only when the workflow has deliberate side effects or scaffolding timing ([Skills](https://code.claude.com/docs/en/skills)).
+The compressed echo of the body is the trigger surface, not redundancy; cut synonyms, never the echo. Set `disable-model-invocation: true` whenever firing should be a deliberate decision: side effects, scaffolding timing, or cost the user did not ask for.
 
 ## Basis: the Things span the promise, once each
 
@@ -30,22 +28,22 @@ Treat the skill as an [ordered basis](https://en.wikipedia.org/wiki/Basis_(linea
 
 > If a thing can be done adequately by means of one, it is superfluous to do it by means of several; for we observe that nature does not employ two instruments where one suffices
 
-Each heading owns one decision moment in execution order; branches that cannot join one spine belong in a separate Skill or a branch file. Inspect the reason behind an existing vector before cutting it ([Chesterton's fence](https://en.wikiquote.org/wiki/G._K._Chesterton#The_Thing_%281929%29)).
+Each heading owns one decision moment in execution order; branches that cannot join one spine belong in a separate skill or a branch file.
 
-## Wording: Three-Rung Progressive Disclosure
+## Wording: the name explains, the text operates
 
-State the goal and constraints, not every mechanical step (Shihipar; DHH relaying Boris on [Lex Fridman #501](https://lexfridman.com/dhh-2-transcript/)), phrase positively to avoid negation rebound (Pocock), and grade every Thing onto the lightest rung that holds behavior:
+The Thing's name and link carry the concept; the sentence carries only the operational twist (what to do, when, how to decide), never a re-explanation of what pretraining knows. Compression grammar: condition, action, and criterion in one breath, semicolons as joints; concrete artifacts over abstractions (numbers, file names, command shapes); goals and constraints, not mechanical steps. Grade every Thing onto the lightest rung that holds behavior:
 
-- **Rung 0 (Noun + canonical link)**: For concepts strong in pretraining, write the established leading word with its source link and at most one tight imperative check. Zero encyclopedia paragraphs.
-- **Rung 1 (1-2 sentence pre-AI tuning fork)**: Keep **only 1-2 sharpest verbatim sentences** (`>`) from a pre-AI primary source *only* where exact phrasing blocks AI-slop drift or a known model bias.
-- **Rung 2 (`references/*.md`)**: Push mutually exclusive branches and heavy reference tables into `references/*.md`; keep `SKILL.md` focused on dispatch and shared invariants.
+- **Rung 0**: established leading word plus canonical link, at most one tight imperative check; zero encyclopedia paragraphs.
+- **Rung 1**: the sharpest 1-2 verbatim sentences (`>`) from a pre-AI primary source, only where exact phrasing blocks drift; the rest stand on the name alone.
+- **Rung 2**: mutually exclusive branches and heavy tables into `references/*.md`.
 
-Weave citations inline (author plain text, link on title, no whole-citation link blobs, no em-dashes in authored prose).
+Phrase positively; a prohibition convicts the smallest harmful variant, never the whole family. Weave citations inline: author plain text, link on title, no em-dashes in authored prose.
 
 ## Shape: each piece on its rung
 
-Rank material by immediacy on Pocock's information hierarchy and split mutually exclusive paths out of `SKILL.md` ([Anthropic](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)): inline what every run needs, point to `references/` for branch-only detail, and keep each folder standalone across sibling skills.
+Open with a one-line frame stating the transformation and the moment count; no preamble. Inline what every run needs, point to `references/` for branch-only detail; a dispatch table is a first-class moment. Keep each folder standalone across sibling skills.
 
 ## Test: run it, then falsify it
 
-Read the draft as the model encountering it cold (Askell, [Lex Fridman #452](https://lexfridman.com/dario-amodei-transcript/)), watch real trajectories and triggering logs, and validate against `grep`, collection indexes, validator tooling, and upstream source diffs. When a cut touches a Skill's survival or ownership, ask the user.
+Read the draft as the model encountering it cold, and watch real trajectories and triggering logs. When a cut touches a skill's survival or ownership, ask the user.
