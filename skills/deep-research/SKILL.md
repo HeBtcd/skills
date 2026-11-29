@@ -1,6 +1,6 @@
 ---
 name: deep-research
-description: "Settle a technical decision with primary-source production evidence, or trace an idea/quote to its established name and earliest source. Use when production outcomes matter more than generic summaries, or when attribution and prior art need verification."
+description: "Settle a technical decision with primary-source production evidence. Use when production outcomes matter more than generic summaries."
 ---
 
 # Deep Research
@@ -15,4 +15,3 @@ Settle decisions on primary-source evidence rather than secondary summaries.
 5. **[Analysis of competing hypotheses](https://www.cia.gov/resources/csi/static/9a5f1162fd0932c29bfed1c030edf4ae/Pyschology-of-Intelligence-Analysis.pdf)** (Heuer, 1999): test evidence across all viable candidates at once, weighting observations that disconfirm alternatives over evidence compatible with all of them.
    > If an item of evidence seems consistent with all the hypotheses, it may have no diagnostic value.
 6. **[Words of estimative probability](https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf)** (Kent, 1964): state the decision answer first, attach calibrated odds for key claims, and name what observation would flip the verdict.
-7. **Concept naming or quote attribution branch**: if the task is tracing an unnamed idea to prior art or verifying a quote's original source, read `references/attribution.md`.
