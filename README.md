@@ -28,6 +28,7 @@ npx skills add HeBtcd/skills
 | [when-in-rome](skills/when-in-rome/SKILL.md) | Writing code in an existing repo that already has its own conventions. |
 | [lambda-ray](https://github.com/HeBtcd/lambda-ray/tree/main/skills/lambda-ray/SKILL.md) | Modeling domains in types, keeping state essential, keeping dependency matrices lower-triangular, and pushing effects to the edges (lives in lambda-ray). |
 | [let-it-crash](skills/let-it-crash/SKILL.md) | Auditing failure paths for detection, error kernels, supervision bounds, and restart limits. |
+| [decouple](skills/decouple/SKILL.md) | Deciding where boundaries go, auditing hidden coupling in a dependency structure, or judging whether a layer earns its place. |
 | [open-from-day-one](skills/open-from-day-one/SKILL.md) | Making a repo buildable, testable, and handoff-ready for a stranger. |
 | [performance-engineering](skills/performance-engineering/SKILL.md) | Estimating, profiling, or proving a performance cost or speedup. |
 | [slim](skills/slim/SKILL.md) | Shrinking a bloated artifact or failing repro to its minimum core. |

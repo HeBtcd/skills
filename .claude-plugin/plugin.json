@@ -10,6 +10,7 @@
   "license": "MIT",
   "skills": [
     "./skills/axiomatize",
+    "./skills/decouple",
     "./skills/deep-research",
     "./skills/for-the-audience",
     "./skills/hebtcd-skill-creator",
