@@ -5,28 +5,10 @@ description: "Restructure a system's modules and layers so each functional requi
 
 # Decouple
 
-Structure work for a system's boundaries: licensing new layers, qualifying them, testing what results. Three moments, in the order the work meets them.
+Audit boundaries in the order work meets them: license layers, qualify them, test the structure. Three moments.
 
-## Indirection: the license to add a layer
-
-David Wheeler's aphorism as Spinellis records it in [Beautiful Code, chapter 17 "Another Level of Indirection"](https://www2.dmst.aueb.gr/dds/pubs/inbook/beautiful_code/html/Spi07g.html):
-
-> All problems in computer science can be solved by another level of indirection
-
-> But that usually will create another problem.
-
-The absurd goal first asks whether a middle layer dissolves it; if one is not enough, add two. The completion is the counterexample budget: a layer that eliminates no real problem merely relocates one.
-
-## Different layer, different abstraction: the entrance exam
-
-Ousterhout, [A Philosophy of Software Design](https://stanford.edu/~ouster/cgi-bin/aposd.php), chapter 7 "Different Layer, Different Abstraction".
-
-A candidate layer earns its place only by shifting the abstraction: adjacent layers must not carry the same one. A pass-through layer forwards calls without changing what they mean; it is interpretation living in code structure, itself the new problem Wheeler warns of. Merge adjacent layers that share one abstraction, split a layer that silently carries two.
-
-## The design matrix: the structural test
-
-Suh's independence axiom, [The Independence Axiom](https://www.axiomaticdesign.com/wp-content/uploads/icad2002_021.pdf) (1990):
-
-> Maintain the independence of functional requirements.
-
-List the functional requirements, list the design parameters, fill the grid `{FR} = [A]{DP}`: diagonal is uncoupled, lower-triangular is decoupled, full is coupled, and only the first two pass. The fully coupled system is the old pirate ship, cannons welded to the hull: aiming means turning the whole ship, while the rotating turret is what decoupling looks like. For cells that fail, the first corollary prescribes the fix, [decoupling of coupled design](https://www.axiomaticdesign.com/wp-content/uploads/icad2000_056.pdf): separate the parts whose requirements have become interdependent. Among arrangements that pass, the information axiom picks the winner: least information content, highest probability of success. When the grid only passes after requirements or parts are deleted, the deletion comes first and this test judges what remains.
+1. **[Indirection: the license to add a layer](https://www2.dmst.aueb.gr/dds/pubs/inbook/beautiful_code/html/Spi07g.html)**: Apply David Wheeler's aphorism as Spinellis records it in Beautiful Code chapter 17 "Another Level of Indirection": before adding a layer, name the absurd goal it dissolves and the real problem it removes; if one layer is not enough, add two. Keep a two-column counterexample budget of problems removed and problems created. Passes when each layer has a before/after counterexample for one removed problem; no problem appears in both columns.
+   > All problems in computer science can be solved by another level of indirection
+   > But that usually will create another problem.
+2. **[Different layer, different abstraction: the entrance exam](https://stanford.edu/~ouster/cgi-bin/aposd.php)**: Apply Ousterhout, A Philosophy of Software Design, chapter 7 "Different Layer, Different Abstraction": require each candidate layer to shift the abstraction, and compare the abstractions adjacent layers carry. Reject pass-through layers that forward calls without changing what they mean; treat interpretation embedded only in code structure as Wheeler's new problem. Merge adjacent layers sharing one abstraction; split a layer silently carrying two. Passes when layer table lists one abstraction per layer, and adjacent rows never match.
+3. **[The design matrix: the structural test](https://www.axiomaticdesign.com/wp-content/uploads/icad2002_021.pdf)**: Apply Suh's independence axiom in The Independence Axiom (1990): list functional requirements, list design parameters, and fill `{FR} = [A]{DP}`. Classify diagonal as uncoupled, lower-triangular as decoupled, and full as coupled; only the first two pass. Use the pirate-ship diagnostic: if aiming a cannon means turning the whole hull, coupling remains; a rotating turret is decoupled. For failing cells, apply the first corollary, [decoupling of coupled design](https://www.axiomaticdesign.com/wp-content/uploads/icad2000_056.pdf): separate parts whose requirements have become interdependent. Among passing arrangements, apply the information axiom: choose least information content and highest probability of success. If the grid passes only after requirements or parts are deleted, delete first and rerun the matrix on what remains. Passes when matrix is complete, labeled diagonal/lower-triangular/full, no coupled cell lacks a separation or deletion action, and the winner records information content.
