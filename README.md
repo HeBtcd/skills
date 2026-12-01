@@ -31,6 +31,7 @@ npx skills add HeBtcd/skills
 | [decouple](skills/decouple/SKILL.md) | Deciding where boundaries go, auditing hidden coupling in a dependency structure, or judging whether a layer earns its place. |
 | [open-from-day-one](skills/open-from-day-one/SKILL.md) | Making a repo buildable, testable, and handoff-ready for a stranger. |
 | [performance-engineering](skills/performance-engineering/SKILL.md) | Estimating, profiling, or proving a performance cost or speedup. |
+| [compiler-engineering](skills/compiler-engineering/SKILL.md) | Designing IRs, structuring passes, licensing transformations, or building a backend. |
 | [slim](skills/slim/SKILL.md) | Shrinking a bloated artifact or failing repro to its minimum core. |
 | [show-your-math](skills/show-your-math/SKILL.md) | Defending or recording where a number, default, or estimate came from. |
 | [write-the-docs](skills/write-the-docs/SKILL.md) | Drafting or syncing a README, design doc, ADR, changelog, or standalone thread writeup (`references/*.md`). |
@@ -38,6 +39,7 @@ npx skills add HeBtcd/skills
 | [plain-language](skills/plain-language/SKILL.md) | Cutting jargon and bloat from specs, instructions, or UI copy. |
 | [review-the-pr](skills/review-the-pr/SKILL.md) | Reviewing a huge diff or sweeping a codebase for a defect class. |
 | [prove-it-wrong](skills/prove-it-wrong/SKILL.md) | Trying to falsify your own diagnosis or plan before trusting it. |
+| [algebraize](skills/algebraize/SKILL.md) | Interrogating a problem for exploitable algebraic structure, or auditing claimed laws before building on them. |
 | [axiomatize](skills/axiomatize/SKILL.md) | Founding a project's principles from use-case coordinates and compiling axioms into invariants. |
 | [hebtcd-skill-creator](skills/hebtcd-skill-creator/SKILL.md) | Creating or restructuring a skill in this repo. |
 | [for-the-audience](skills/for-the-audience/SKILL.md) | Turning scattered discussion into a self-contained document for readers who were not in the room. |
