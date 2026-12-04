@@ -1,0 +1,17 @@
+---
+name: plain-language
+description: "Rewrite a spec, instruction, doc, or UI copy into plain language, preserving exact meaning. Use when the text is too long, jargon-dense, or overwrought for its reader."
+---
+
+# Plain Language
+
+Carry the exact same meaning to the target reader with minimum friction. Seven moments.
+
+1. **[Write for your audience](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/audience/index.md)**: write one line naming the reader, what they know, and the action they must take before rewriting. Passes when the line exists and edits serve it.
+2. **[Inverted pyramid](https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism))**: move the takeaway or required action into the first sentence; order the rest by diminishing importance. Passes when the first sentence alone says what to do.
+3. **[Omit needless words](https://www.gutenberg.org/cache/epub/37134/pg37134.txt)** (Strunk, rule 13): delete empty throat-clearing and redundant clauses; make every word tell. Passes when cutting any further sentence would lose a fact or caveat.
+4. **Page shape** ([Lists](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/organize/use-lists.md), [Tables](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/design/use-tables-to-make-complex-material-easier-to-understand.md), [Headings](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/organize/add-useful-headings.md)): turn series into parallel lists, conditional matrices into if-then tables, vague topic headers into question or statement headings. Passes when no inline series of three or more, prose-hidden matrix, or vague header survives.
+5. **Sentences** ([Short sentences](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/concise/write-short-sentences.md), [Active voice](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/conversational/use-active-voice.md), [Address the user](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/audience/address-the-user.md), [Must](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/conversational/use-must-to-indicate-requirements.md), [Positive language](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/concise/use-positive-language.md)): one idea per sentence, name the actor ("you"), map modals (`must`, `must not`, `may`, `should`), prefer positive conditions. Passes when no sentence carries two ideas and every requirement uses a mapped modal.
+6. **[Let the meaning choose the word](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/)** (Orwell, 1946) & **[Consistent terms](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/words/use-the-same-terms-consistently.md)**: swap jargon for concrete words and never vary the name of the same object. Passes when each object's term greps with zero synonym variants.
+   > What is above all needed is to let the meaning choose the word, and not the other way about.
+7. **[Check the round trip](https://raw.githubusercontent.com/GSA/plainlanguage.gov/main/_pages/guidelines/test/paraphrase-testing.md)** ([Back-translation](https://en.wikipedia.org/wiki/Translation#Back-translation)): list the original's claims and caveats and verify each against the rewrite. Passes when all survive and the addition count is zero.
