@@ -34,6 +34,7 @@ npx skills add HeBtcd/skills
 | [let-it-crash](skills/let-it-crash/SKILL.md) | Auditing failure paths for detection, error kernels, supervision bounds, and restart limits. |
 | [open-from-day-one](skills/open-from-day-one/SKILL.md) | Making a repo buildable, testable, and handoff-ready for a stranger. |
 | [performance-engineering](skills/performance-engineering/SKILL.md) | Estimating, profiling, or proving a performance cost or speedup. |
+| [pin](skills/pin/SKILL.md) | Pinning confirmed chat excerpts into a single-file closed-world baseline, superseding conflicts, or auditing plans for unconfirmed scope. |
 | [plain-language](skills/plain-language/SKILL.md) | Cutting jargon and bloat from specs, instructions, or UI copy. |
 | [play-it-back](skills/play-it-back/SKILL.md) | Replaying the real goal before acting on a short, vague, or solution-shaped ask. |
 | [prove-it-wrong](skills/prove-it-wrong/SKILL.md) | Trying to falsify your own diagnosis or plan before trusting it. |
