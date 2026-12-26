@@ -2,7 +2,7 @@
 
 [English](README.md) / [简体中文](README.zh-CN.md)
 
-A collection of 23 skills for coding agents. Each [skill](skills/) describes when to use it, how to work through the task and what evidence to check before finishing.
+A collection of 24 skills for coding agents. Each [skill](skills/) describes when to use it, how to work through the task and what evidence to check before finishing.
 
 ## Try one on a pull request
 
@@ -36,6 +36,7 @@ Invoke skills marked `disable-model-invocation: true` explicitly in clients that
 | Clarify the request | [play-it-back](skills/play-it-back/SKILL.md), [what-are-we-assuming](skills/what-are-we-assuming/SKILL.md), [pin](skills/pin/SKILL.md) |
 | Check sources and terminology | [deep-research](skills/deep-research/SKILL.md), [is-this-a-thing](skills/is-this-a-thing/SKILL.md) |
 | Verify what can be reconstructed | [reconstruct](skills/reconstruct/SKILL.md) |
+| Define what a system must provide | [primitives](skills/primitives/SKILL.md) |
 | Design a system | [axiomatize](skills/axiomatize/SKILL.md), [algebraize](skills/algebraize/SKILL.md), [decouple](skills/decouple/SKILL.md), [compiler-engineering](skills/compiler-engineering/SKILL.md), [let-it-crash](skills/let-it-crash/SKILL.md) |
 | Implement and measure | [when-in-rome](skills/when-in-rome/SKILL.md), [performance-engineering](skills/performance-engineering/SKILL.md), [show-your-math](skills/show-your-math/SKILL.md) |
 | Review and reproduce | [review-the-pr](skills/review-the-pr/SKILL.md), [prove-it-wrong](skills/prove-it-wrong/SKILL.md), [slim](skills/slim/SKILL.md), [open-from-day-one](skills/open-from-day-one/SKILL.md) |
@@ -50,7 +51,7 @@ From the repository root, compare the tracked skill folders with the plugin mani
 
 ```sh
 git ls-files 'skills/*/SKILL.md'
-python -c "import json,pathlib; p=pathlib.Path; files=json.loads(p('.claude-plugin/plugin.json').read_text())['skills']; assert len(files)==len(set(files))==23 and all((p(d)/'SKILL.md').is_file() for d in files)"
+python -c "import json,pathlib; p=pathlib.Path; files=json.loads(p('.claude-plugin/plugin.json').read_text())['skills']; assert len(files)==len(set(files))==24 and all((p(d)/'SKILL.md').is_file() for d in files)"
 ```
 
 [MIT](LICENSE)
