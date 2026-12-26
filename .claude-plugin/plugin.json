@@ -23,6 +23,7 @@
     "./skills/pin",
     "./skills/plain-language",
     "./skills/play-it-back",
+    "./skills/primitives",
     "./skills/prove-it-wrong",
     "./skills/reconstruct",
     "./skills/review-the-pr",
