@@ -24,6 +24,7 @@
     "./skills/plain-language",
     "./skills/play-it-back",
     "./skills/prove-it-wrong",
+    "./skills/reconstruct",
     "./skills/review-the-pr",
     "./skills/show-your-math",
     "./skills/slim",
