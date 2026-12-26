@@ -1,51 +1,55 @@
-<img src="assets/poster.svg" alt="HeBtcd Skills">
+# skills
 
-# HeBtcd Skills
+[English](README.md) / [简体中文](README.zh-CN.md)
 
-Reusable engineering and communication skills for AI coding agents (Claude Code, Codex, Cursor, OpenCode), compiled under Three-Rung Progressive Disclosure: canonical concept links, sharp pre-AI primary tuning forks, and branch files under `references/`.
+A collection of 22 skills for coding agents. Each [skill](skills/) describes when to use it, how to work through the task and what evidence to check before finishing.
+
+## Try one on a pull request
+
+Open [review-the-pr](skills/review-the-pr/SKILL.md) and give your agent a diff it can read. You can use the file directly or invoke the installed skill.
+
+> Use review-the-pr to review this diff. For every blocking issue, cite the changed line, show a failing input and explain what worked before. List anything you couldn't verify.
+
+Check that each reported regression follows from the diff or a reproducible test. A suggested style change alone should never block the patch.
 
 ## Install
 
-**Claude Code plugin**
+For Claude Code, add the [marketplace](.claude-plugin/marketplace.json) and install the [plugin](.claude-plugin/plugin.json).
 
 ```sh
-claude plugin marketplace add HeBtcd/skills && claude plugin install skills@hebtcd
+claude plugin marketplace add HeBtcd/skills
+claude plugin install skills@hebtcd
 ```
 
-**Any agent harness**
+For clients supported by the skills CLI, select the skills and targets interactively.
 
 ```sh
 npx skills add HeBtcd/skills
 ```
 
-## Skills
+Invoke skills marked `disable-model-invocation: true` explicitly in clients that support this flag. For example, [write-the-docs](skills/write-the-docs/SKILL.md) selects one [reference](skills/write-the-docs/references/) for a README, design doc, decision record, changelog or standalone writeup. The other formats stay out of that task's context.
 
-| Skill | Use when |
-|---|---|
-| [algebraize](skills/algebraize/SKILL.md) | Interrogating a problem for exploitable algebraic structure, or auditing claimed laws before building on them. |
-| [axiomatize](skills/axiomatize/SKILL.md) | Founding a project's principles from use-case coordinates and compiling axioms into invariants. |
-| [compiler-engineering](skills/compiler-engineering/SKILL.md) | Designing IRs, structuring passes, licensing transformations, or building a backend. |
-| [decouple](skills/decouple/SKILL.md) | Deciding where boundaries go, auditing hidden coupling in a dependency structure, or judging whether a layer earns its place. |
-| [deep-research](skills/deep-research/SKILL.md) | Settle technical decisions with primary-source production evidence. |
-| [for-the-audience](skills/for-the-audience/SKILL.md) | Turning scattered discussion into a self-contained document for readers who were not in the room. |
-| [hebtcd-skill-creator](skills/hebtcd-skill-creator/SKILL.md) | Creating or restructuring a skill in this repo. |
-| [is-this-a-thing](skills/is-this-a-thing/SKILL.md) | Tracing an idea to the name it already has, or checking an attribution before repeating it. |
-| [lambda-ray](https://github.com/HeBtcd/lambda-ray/tree/main/skills/lambda-ray/SKILL.md) | Modeling domains in types, keeping state essential, keeping dependency matrices lower-triangular, and pushing effects to the edges (lives in lambda-ray). |
-| [let-it-crash](skills/let-it-crash/SKILL.md) | Auditing failure paths for detection, error kernels, supervision bounds, and restart limits. |
-| [open-from-day-one](skills/open-from-day-one/SKILL.md) | Making a repo buildable, testable, and handoff-ready for a stranger. |
-| [performance-engineering](skills/performance-engineering/SKILL.md) | Estimating, profiling, or proving a performance cost or speedup. |
-| [pin](skills/pin/SKILL.md) | Pinning confirmed chat excerpts into a single-file closed-world baseline, superseding conflicts, or auditing plans for unconfirmed scope. |
-| [plain-language](skills/plain-language/SKILL.md) | Cutting jargon and bloat from specs, instructions, or UI copy. |
-| [play-it-back](skills/play-it-back/SKILL.md) | Replaying the real goal before acting on a short, vague, or solution-shaped ask. |
-| [prove-it-wrong](skills/prove-it-wrong/SKILL.md) | Trying to falsify your own diagnosis or plan before trusting it. |
-| [review-the-pr](skills/review-the-pr/SKILL.md) | Reviewing a huge diff or sweeping a codebase for a defect class. |
-| [show-your-math](skills/show-your-math/SKILL.md) | Defending or recording where a number, default, or estimate came from. |
-| [slim](skills/slim/SKILL.md) | Shrinking a bloated artifact or failing repro to its minimum core. |
-| [straight-answer](skills/straight-answer/SKILL.md) | Answering a challenged judgment at its strongest or stripping defensiveness and padding from a reply. |
-| [what-are-we-assuming](skills/what-are-we-assuming/SKILL.md) | Aligning real intent before acting, handling vague/XY prompts, or surfacing hidden premises in a plan. |
-| [when-in-rome](skills/when-in-rome/SKILL.md) | Writing code in an existing repo that already has its own conventions. |
-| [write-the-docs](skills/write-the-docs/SKILL.md) | Drafting or syncing a README, design doc, ADR, changelog, or standalone thread writeup (`references/*.md`). |
+## Skill index
 
-## License
+| Task | Skills |
+| --- | --- |
+| Clarify the request | [play-it-back](skills/play-it-back/SKILL.md), [what-are-we-assuming](skills/what-are-we-assuming/SKILL.md), [pin](skills/pin/SKILL.md) |
+| Check sources and terminology | [deep-research](skills/deep-research/SKILL.md), [is-this-a-thing](skills/is-this-a-thing/SKILL.md) |
+| Design a system | [axiomatize](skills/axiomatize/SKILL.md), [algebraize](skills/algebraize/SKILL.md), [decouple](skills/decouple/SKILL.md), [compiler-engineering](skills/compiler-engineering/SKILL.md), [let-it-crash](skills/let-it-crash/SKILL.md) |
+| Implement and measure | [when-in-rome](skills/when-in-rome/SKILL.md), [performance-engineering](skills/performance-engineering/SKILL.md), [show-your-math](skills/show-your-math/SKILL.md) |
+| Review and reproduce | [review-the-pr](skills/review-the-pr/SKILL.md), [prove-it-wrong](skills/prove-it-wrong/SKILL.md), [slim](skills/slim/SKILL.md), [open-from-day-one](skills/open-from-day-one/SKILL.md) |
+| Explain a decision | [for-the-audience](skills/for-the-audience/SKILL.md), [plain-language](skills/plain-language/SKILL.md), [straight-answer](skills/straight-answer/SKILL.md), [write-the-docs](skills/write-the-docs/SKILL.md) |
+| Maintain this collection | [hebtcd-skill-creator](skills/hebtcd-skill-creator/SKILL.md) |
+
+The [lambda-ray skill](https://github.com/HeBtcd/lambda-ray/tree/main/skills/lambda-ray) lives in its own repository and is installed separately.
+
+## Check the local plugin
+
+From the repository root, compare the tracked skill folders with the plugin manifest. If you have Claude Code, run `claude plugin validate . --strict` as well.
+
+```sh
+git ls-files 'skills/*/SKILL.md'
+python -c "import json,pathlib; p=pathlib.Path; files=json.loads(p('.claude-plugin/plugin.json').read_text())['skills']; assert len(files)==len(set(files))==22 and all((p(d)/'SKILL.md').is_file() for d in files)"
+```
 
 [MIT](LICENSE)
