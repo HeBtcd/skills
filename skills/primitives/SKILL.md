@@ -1,5 +1,6 @@
 ---
 name: primitives
+disable-model-invocation: true
 description: "Derive relative primitives from a caller’s domain edit, test existing providers, and prune capabilities and wrappers. Use for independent downstream problems, research assumptions, repository splits, agent tools, declarative APIs, learned providers, or creative choices."
 ---
 

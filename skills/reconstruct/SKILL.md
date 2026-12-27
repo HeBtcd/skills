@@ -1,5 +1,6 @@
 ---
 name: reconstruct
+disable-model-invocation: true
 description: "Reconstruct from source. Verify catalog completeness, migration or rewrite fidelity, and recoverability before collecting, summarizing, caching or discarding data."
 ---
 
