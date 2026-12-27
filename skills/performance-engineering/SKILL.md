@@ -1,5 +1,6 @@
 ---
 name: performance-engineering
+disable-model-invocation: true
 description: "Estimate cost, profile a workload and validate a speedup. Use for latency, throughput, memory pressure, algorithm changes, batching, or performance claims."
 ---
 

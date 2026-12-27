@@ -1,5 +1,6 @@
 ---
 name: show-your-math
+disable-model-invocation: true
 description: "Defend a number, default, or estimate by showing where it came from: trace the reason it was set, rebuild the derivation, weigh it against similar finished cases, test the chain for the answers it rules out, state the precision it earns, and record the source where it lives. Use when a figure is challenged on review, or when writing down a value that will have to stand later."
 ---
 
@@ -15,4 +16,4 @@ A number earns trust from provenance, falsifiable bounds, and rendered behavior.
 5. **[False precision](https://en.wikipedia.org/wiki/False_precision)**: round figures to the significant digits or interval warranted by the coarsest input. Passes when no figure carries more significant digits than the coarsest input earns.
 6. **[Overshoot](https://en.wikipedia.org/wiki/Overshoot_(typography))** & **[Don't trust maths in design!](https://x.com/neelwithit/status/2121633125872832921)** (Hoefler & Frere-Jones; Neel): when a value renders visually or physically, inspect the rendered output as the final verdict over arithmetic. Passes when the artifact was inspected and adjusted where arithmetic and appearance disagreed.
    > [...] type design can be a maddening game of drawing things differently in order to make them appear the same.
-7. **[Magic number](https://en.wikipedia.org/wiki/Magic_number_(programming))**: bind the surviving figure to a named constant. Passes when it appears exactly once, with derivation and units in its comment, and zero bare occurrences elsewhere.
+7. **[Magic number](https://en.wikipedia.org/wiki/Magic_number_(programming))**: bind each surviving non-trivial figure to a single named constant carrying units, and record non-obvious derivation where it belongs (commit message, doc, or constant) without forcing redundant comments. Passes when the figure has one named definition with units and any non-obvious derivation is traceable.

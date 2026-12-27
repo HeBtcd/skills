@@ -1,5 +1,6 @@
 ---
 name: slim
+disable-model-invocation: true
 description: "Remove unnecessary decisions, code and prose. Use for breaking redesigns, bloated APIs, speculative features, redundant documents, or shrinking a failing example."
 ---
 

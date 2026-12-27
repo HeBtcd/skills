@@ -1,5 +1,6 @@
 ---
 name: axiomatize
+disable-model-invocation: true
 description: "Derive independent axioms from cases and test them against counterexamples. Use for system principles, API laws, operation sets, ambiguous outputs, conflicting requirements, or missing checks."
 ---
 
