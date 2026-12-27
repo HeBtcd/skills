@@ -1,0 +1,9 @@
+{
+  "name": "hebtcd-skills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check.mjs && node --test scripts/check.test.mjs",
+    "test:claude": "claude plugin validate . --strict"
+  }
+}

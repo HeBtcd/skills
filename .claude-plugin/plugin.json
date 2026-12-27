@@ -7,31 +7,5 @@
     "url": "https://github.com/HeBtcd"
   },
   "repository": "https://github.com/HeBtcd/skills",
-  "license": "MIT",
-  "skills": [
-    "./skills/algebraize",
-    "./skills/axiomatize",
-    "./skills/compiler-engineering",
-    "./skills/decouple",
-    "./skills/deep-research",
-    "./skills/for-the-audience",
-    "./skills/hebtcd-skill-creator",
-    "./skills/is-this-a-thing",
-    "./skills/let-it-crash",
-    "./skills/open-from-day-one",
-    "./skills/performance-engineering",
-    "./skills/pin",
-    "./skills/plain-language",
-    "./skills/play-it-back",
-    "./skills/primitives",
-    "./skills/prove-it-wrong",
-    "./skills/reconstruct",
-    "./skills/review-the-pr",
-    "./skills/show-your-math",
-    "./skills/slim",
-    "./skills/straight-answer",
-    "./skills/what-are-we-assuming",
-    "./skills/when-in-rome",
-    "./skills/write-the-docs"
-  ]
+  "license": "MIT"
 }
