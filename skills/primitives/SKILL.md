@@ -1,24 +1,29 @@
 ---
 name: primitives
-description: "Derive and test the primitives needed to isolate a research dependency, split repositories, or design agent tools and MCP interfaces."
+description: "Derive relative primitives from a caller’s domain edit, test existing providers, and prune capabilities and wrappers. Use for independent downstream problems, research assumptions, repository splits, agent tools, declarative APIs, learned providers, or creative choices."
 ---
 
 # Primitives
 
-Separate what the agent can construct from what this layer must provide. Four steps.
+Turn a caller’s intended change into a tested domain contract in seven decisions.
 
-1. **Abstraction barriers** (Abelson and Sussman with Sussman, [Abstraction Barriers](https://sicp.sourceacademy.org/chapters/2.1.2.html)). Define the parent question and an independent success criterion. Inventory available facts, computation, authorized effects and obligations inherited from actual use. Finish when every required outcome has a construction, a provider or a named gap.
+1. **[Abstraction barriers](https://sicp.sourceacademy.org/chapters/2.1.2.html)** (Abelson and Sussman with Sussman). Name the parent, caller, available facts, computations and authorized effects. Specify one change, what must stay fixed and how the caller will observe both. Finish with a falsifiable example and a second case reserved for transfer, with any cost limits.
 
-2. **Progressive disclosure** (Anthropic, [Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)). Follow the matching procedure for each boundary under review.
+2. **[Problem decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html)** (Parnas). Assume perfect delivery. Trace each remaining difficulty to a missing upstream fact or effect, an agreed recipe, or a downstream decision with its own success criterion. For the last, hold the provider fixed and exhibit two valid results the consumer must distinguish. Record who chooses, what they control and what evidence decides. Recurse only on an independent question. Its answer may serve several parents.
+
+3. **[Progressive disclosure](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)** (Anthropic). Follow each applicable branch. Attach its result or missing prerequisite to the relevant dependency.
 
    | Decision | Procedure |
    | --- | --- |
-   | What can research take as given? | [Assumptions](references/assumptions.md) |
-   | Can two repositories evolve independently? | [Repositories](references/repositories.md) |
-   | Which agent operations must the host expose? | [Tools](references/tools.md) |
+   | Which premise can the parent borrow? | [Assumptions](references/assumptions.md) |
+   | Can repositories evolve independently? | [Repositories](references/repositories.md) |
+   | Which operations require host authority? | [Tools](references/tools.md) |
+   | How should a domain edit, model swap or creative choice be evaluated? | [Domain controls](references/controls.md) |
 
-   Finish when each proposed dependency has a contract and a way to test it.
+4. **[Your Game Is a Harness](https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code)** (Kukshtel). Shortlist established providers by adoption, maintenance and fit. Try a versioned implementation directly, then adapt or compose only where needed. Reproduce the baseline, edit one input, replay and locate the first difference without rebuilding when data suffices. Report history, warm-up or recovery, precision, latency, storage and integration cost. Requery changed external conditions. Identify the smallest unmet obligation before writing a replacement.
 
-3. **Irredundant generating sets** (Jonušas and Troscheit, [Random Ubiquitous Transformation Semigroups](https://arxiv.org/abs/1705.05709)). Withhold one candidate. Try a construction using the rest. Update the set after each removal and replay every recipe with the survivors alone. Finish with a recipe for each removal and evidence for each survivor (indistinguishable states requiring different choices, an unreachable effect or a named uncertainty).
+5. **[Irredundant generating sets](https://arxiv.org/abs/1705.05709)** (Jonušas and Troscheit). Withhold one capability at a time. After each removal update the basis and reconstruct every required outcome from the survivors. Keep the recipes. For each survivor give indistinguishable inputs needing different answers, an unreachable effect or an explicit gap. Claim only local irredundancy under the stated operations.
 
-4. **Composability** (Shipper and Claude, [Agent-native Architectures](https://every.to/guides/agent-native), Jones and Kelly, [Code execution with MCP](https://www.anthropic.com/research/code-execution-with-mcp)). Use the resulting basis to derive a consequence or run a new strategy on an isolated fixture. Limit the conclusion to the evidence. Finish with a proof, a reproducible comparison of expected and observed results, or an explicitly unrun test with its missing prerequisite.
+6. **[Information hiding](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html)** (Parnas). Separately remove the wrapper. Try inlining the recipe or calling the provider directly. Retain a module only for a decision, invariant, authority or measured change cost it takes off callers. Distinguish an independent research problem from a package boundary.
+
+7. **[Threshold and ceiling](https://www.cs.cmu.edu/~amulet/papers/futureofhciACM.pdf)** (Myers, Hudson and Pausch). Freeze the surface. Try the ordinary edit and reserved case using only the published contract. Record who tried them. Count domain edits, new code, iterations and runtime. Fail any recipe that hides the domain solver in caller code or an unconstrained callback. Stop when both changes preserve the invariants within the stated budgets. Reopen only for a counterexample or measurable gain. Mark unrun checks and their blockers.

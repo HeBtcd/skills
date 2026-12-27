@@ -1,0 +1,11 @@
+# Domain controls
+
+Test a domain edit in up to four comparisons. Use the first for every edit, the second for replacement, the third for generation and the fourth for preference.
+
+1. **[The Rule of Least Power](https://www.w3.org/2001/tag/doc/leastPower.html)** (Mendelsohn and Berners-Lee). Express the desired change, invariants and preferences as inspectable data. Declare units, frames of reference and conflict behavior where relevant. For example, delay a turn while keeping planted feet fixed. A declarative request specifies the result. A domain control also carries the rules needed to preserve those contacts. Pass when a caller can vary the goal without implementing the solver, and an impossible request produces a visible conflict.
+
+2. **[Control Operators for Interactive Character Animation](https://www.theorangeduck.com/page/control-operators-interactive-character-animation)** (Gou, van de Panne and Holden). Change one domain control with the provider fixed. Then fix the request and switch providers. For a neural candidate bind feature order, normalization, time offsets, masks, recurrent state and decoded outputs at the adapter using [ONNX IR](https://onnx.ai/onnx/repo-docs/IR.html) or the provider’s schema. Compare the requested effect and protected observations. Report supplied facts and decisions left to each provider. Withhold a decisive signal. Credit only the work each provider performed. Given eligibility, choosing when to grab proves timing alone.
+
+3. **[Reproducibility](https://docs.pytorch.org/docs/2.9/notes/randomness.html)** (PyTorch). Preserve the selected artifact and inputs for replay. For fresh inference pin model, preprocessing, runtime, randomness and restoration method. Compare artifact playback separately from regenerated results. Report which comparison is exact, tolerance-based, distributional or untested.
+
+4. **[Deep Reinforcement Learning from Human Preferences](https://arxiv.org/abs/1706.03741)** (Christiano et al.). When multiple candidates pass hard constraints, compare the same pair under named evaluators or blinded human judgments. Record preferences, ties and disagreement separately from validity. Pass when a new evaluator can change the ranking without changing feasibility.
