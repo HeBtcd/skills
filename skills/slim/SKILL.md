@@ -1,19 +1,20 @@
 ---
 name: slim
-description: "Reduce a bloated artifact or a failing repro to its essential minimum. Use when code, a feature set, or a document is over-built and the question is what can go, or when a bug reproduction needs shrinking to the smallest case that still fails."
+description: "Remove unnecessary decisions, code and prose. Use for breaking redesigns, bloated APIs, speculative features, redundant documents, or shrinking a failing example."
 ---
 
 # Slim
 
-Work the seven moments in order: fix the check, cut candidates against it, and stop at the irreducible minimum.
+Reduce the artifact against a fixed observable test in six decisions.
 
-1. **The oracle**: before cutting, write an executable check or explicit behavior list. For a repro, keep a [SSCCE](https://sscce.org/) that still fails; for a system, protect every observable behavior callers depend on ([Hyrum's Law](https://www.hyrumslaw.com/)). Passes when written before cutting: the repro still fails, or each behavior has a check.
-   > With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
-2. **[Dead code](https://en.wikipedia.org/wiki/Dead_code)**: delete unreachable functions, unread results, dead branches, and unused modules after checking each for hidden side effects. Passes when reference search shows no live use and the oracle stays green.
-3. **[YAGNI](https://martinfowler.com/bliki/Yagni.html)** (Fowler): drop speculative flags, hooks, and abstractions built only for a presumed future; keep only what current requirements earn. Passes when each survivor has a current caller or written requirement.
-   > [...] any abstraction that makes it harder to understand the code for current requirements is presumed guilty.
-4. **[Omit needless words](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm)** (Strunk, *The Elements of Style* 1918, rule 13): cut every sentence and word in docs or copy that does no work for the reader. Passes when each sentence is tagged in review as fact, instruction, or decision; untagged sentences are cut.
-5. **[Chesterton's fence](https://en.wikiquote.org/wiki/G._K._Chesterton#The_Thing_(1929))** (Chesterton, *The Thing* 1929): before cutting anything unexplained, find the commit, ticket, or call site that put it there and confirm the purpose is gone. Passes when the deletion names the origin evidence and obsolete purpose, or is restored.
-   > If you don't see the use of it, I certainly won't let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.
-6. **[Delta debugging](https://www.debuggingbook.org/html/DeltaDebugger.html)** (Zeller): cut in shrinking chunks (halves, quarters, single elements), keeping oracle-preserving cuts and restoring oracle-breaking ones. Passes when each accepted chunk has a green oracle run and broken chunks are reverted.
-7. **[Nothing left to take away](https://en.wikiquote.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)** (Saint-Exupéry, *Wind, Sand and Stars* 1939): stop when the next cut breaks the oracle. Passes when no candidate remains whose removal keeps the oracle green.
+1. **[Public API](https://semver.org/spec/v2.0.0.html)** (Preston-Werner). Separate protected outcomes from interface choices explicitly allowed to break. For a [minimal reproducer](https://www.sscce.org/) (Thompson), fix the failure signature. Pass when each protected outcome has a baseline check, and each permitted break names affected callers and a migration or deliberate retirement.
+
+2. **[History](https://git-scm.com/docs/git-log)** (Git). Trace obscure branches, side effects and apparent dead code to callers, tests or the change that introduced them. Include undocumented observable dependencies under [Hyrum’s Law](https://www.hyrumslaw.com/) (Wright). Pass when every candidate has a known purpose or is marked unresolved and retained.
+
+3. **[YAGNI](https://martinfowler.com/bliki/Yagni.html)** (Fowler). First try deleting the requirement-free path, option or wrapper. For an authorized redesign sketch the smallest replacement from surviving uses, then compare with direct use of an existing provider. Pass when every retained surface protects a required behavior or saves identifiable caller work. Count compatibility layers and duplicated logic.
+
+4. **[Omit needless words](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm)** (Strunk). For prose, cut repetition and move each rule beside its decision. Pass when every remaining line supports a task, check or lookup.
+
+5. **[Delta debugging](https://www.debuggingbook.org/html/DeltaDebugger.html)** (Zeller). Test reversible cuts from groups down to single candidates. For a redesign migrate the smallest real caller with the cut. For a reduction rerun every protected check. For a reproducer require the original failure signature. Restore failed trials without disturbing unrelated work.
+
+6. **[Information hiding](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html)** (Parnas). Compare before and after across API, implementation, tests and callers. Account for lost behavior and work pushed downstream. Stop with a witness for each remaining disputed cut or an explicit untested risk. Report local reduction and migration cost.
