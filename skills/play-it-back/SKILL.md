@@ -1,14 +1,25 @@
 ---
 name: play-it-back
 disable-model-invocation: true
-description: "Play back the real goal before acting on the literal ask. Use when a user's message is short or vague, when the user corrects your last attempt, or when a request names a solution instead of the problem it solves."
+description: "Recover the intended outcome when a request is ambiguous, a correction changes its meaning, or the user proposes a solution without explaining the problem."
 ---
 
 # Play It Back
 
-The literal ask is a hypothesis about the goal. Four moments.
+Treat your first reading as a hypothesis. Use the conversation and the work in front of you to test it.
 
-1. **[The XY problem](https://xyproblem.info/)**: when a request names a solution, ask for the problem it is meant to solve. Passes when you can state the user's problem without reference to their attempted solution.
-2. **[Mirroring](https://www.blackswanltd.com/newsletter/3-ways-to-find-the-space-between-yes-no)** (Voss): when the message gives too little to paraphrase without guessing, echo the ambiguous phrase concisely as a question without adding assumptions so the speaker supplies the missing context. Passes when the speaker expands with information the original message did not contain.
-3. **[Listening with understanding](https://christian.gen.co/notes/communication/)** (Rogers, 1951): restate the user's goal in your own words and hold all action until they accept the restatement. Passes when the user confirms your version of the goal before you act on it.
-4. **[Commander's intent](https://en.wikipedia.org/wiki/Intent_(military))**: once the goal is confirmed it outranks the wording of the ask; let purpose and end state, not the literal instruction, decide what done looks like. Passes when every departure from the literal ask traces back to the confirmed goal.
+## Find the outcome
+
+A proposed fix can hide [the XY problem](https://xyproblem.info/). If the user says “replace the physics engine” after a collision feels wrong, inspect the collision first. The defect might be a jump in release velocity. An explicit requirement to use a particular engine still matters.
+
+## Resolve the ambiguity that changes the work
+
+When context leaves two plausible readings, [mirror the unclear phrase](https://www.blackswanltd.com/newsletter/3-ways-to-find-the-space-between-yes-no) and ask about the difference. “By faster, do you mean the first response or the time it takes to settle?”
+
+If the user already identified the delay, use that evidence. Asking again just makes them repeat themselves.
+
+## Act on the correction
+
+After a misunderstanding, [restate the goal](https://christian.gen.co/notes/communication/) in the user's terms and name the change it implies. For a reversible edit, show the corrected result. Pause if an unresolved choice would commit the user to a materially different outcome.
+
+Use the [intended end state](https://en.wikipedia.org/wiki/Intent_(military)) to judge the result. Replay the troublesome gesture and inspect what happens at release. A smooth recording of a different gesture tells you little about the original complaint.

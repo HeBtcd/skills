@@ -1,21 +1,29 @@
 ---
 name: fitness-functions
 disable-model-invocation: true
-description: "Audit unstructured agent-facing text, compile enforceable rules and anti-complexity guardrails into automated fitness functions, lints, types, or tests, delete dead prose, and prove via pre-registered blinded ablation with transcript audits what remaining text earns its context window. Use when auditing AGENTS.md, skills, rules, or architecture docs, when encoding structural boundaries or complexity caps into CI to curb AI brute-force code, or when testing whether agent instructions justify their token cost."
+description: "Audit agent instructions and architectural constraints. Use when deciding what belongs in code, which guidance changes real work, or whether a metric hides a regression."
 ---
 
 # Fitness Functions
 
-Replace enforceable agent-facing prose with automated integrity checks, then prove empirically what remaining text earns its context window. Seven moments.
+Find a failure the team cares about. Trace how an agent could produce it while following the current guidance.
 
-1. **[Second Law of Software Architecture](https://fundamentalsofsoftwarearchitecture.com/)** (Richards & Ford, 2025): inventory every agent-facing doc, rule, skill, and architecture/spec markdown file with exact byte size and injection mode (always-loaded vs. on-demand), then classify each claim into restates code or types (delete), mechanically enforceable (automate then delete), or irreducible judgment or decision rationale (candidate to keep only if concise). Passes when every file has a byte count and every claim carries exactly one class, with architectural *why* kept separate from normative rules.
-   > Why is more important than how.
-2. **[Architectural fitness function](https://evolutionaryarchitecture.com/)** (Ford, Parsons, Kua & Sadalage; [Richards & Ford](https://fundamentalsofsoftwarearchitecture.com/), 2025, ch. 6 & 26): compile every mechanically enforceable claim into CI, compiler/type constraints, linters, or structural tests (such as ArchUnit, NetArchTest, TSArch, PyTestArch, cyclic-dependency checks, cyclomatic-complexity caps, or schema checks) to catch accidental complexity and boundary erosion, guard against metric gaming (such as coverage without assertions), verify each new check fails on a violation and passes on the repo, then delete the superseded and redundant prose. Passes when every automated rule has a verified failing-then-passing check, gaming loopholes are closed, and its prose duplicate is deleted.
-   > An architectural fitness function provides an objective integrity assessment of some architectural characteristic(s).
-   > Generative AI tends to solve problems by brute force, often leading to accidental complexity.
-3. **[Preregistration](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/)** (Nosek et al., PNAS 2018): before running any eval, select 1 to 2 representative real tasks from the target repo (or a named downstream code repo when auditing a standalone loadout), build deterministic probe/stress tests plus an objective rubric, and lock a numeric prune rule (for example, drop the larger text set unless hard-test pass rate is at least equal and median rubric score beats the smaller set by at least 2 points). Passes when tasks, probe tests, rubric, and prune rule are written before the first replicate runs.
-   > Mistaking generation of postdictions with testing of predictions reduces the credibility of research findings.
-4. **[Ablation study](https://en.wikipedia.org/wiki/Ablation_(artificial_intelligence))**: run at least 3 fresh isolated replicates per condition on clean commits that differ only in the agent-facing text under test: `A` full current instructions and skills, `B` domain-only instructions, and `C` minimal root instructions only (zero skills or extra docs), controlling both always-loaded pointers and on-demand files. Passes when all conditions have equal replicate counts from clean commits differing solely in the text under test.
-5. **[Manipulation check](https://en.wikipedia.org/wiki/Manipulation_check)**: audit every replicate's execution transcript to verify which docs and skills were actually opened during the run versus sitting passively in the system prompt or never read, and flag any cross-condition leak. Passes when every replicate has a file-open table separating read files from unread system-prompt text and zero unresolved leaks remain.
-6. **[Blinded experiment](https://en.wikipedia.org/wiki/Blinded_experiment)**: strip branch names, commit SHAs, notes, and condition-identifying markers (including skill-signature comments or formatting) from diffs and built artifacts, then grade each replicate with the deterministic probe tests plus a separate judge model scored solely against the pre-registered rubric, guarding against solutions that Goodhart the probe tests. Passes when grading inputs contain zero condition identifiers, probe-test gaming is ruled out, and every replicate has both probe-test results and a blinded judge score.
-7. **[Poka-yoke](https://en.wikipedia.org/wiki/Poka-yoke)** (Shingo, 1986): report the scorecard, unopened docs/skills, and where extra text helped or hurt; delete every text set that fails the pre-registered prune rule; convert every recurring failure mode found in the eval into an automated test, type, or lint, never new prose. Passes when every loser under the prune rule is deleted and every recurring failure maps to a committed check.
+## Protect the behavior
+
+Separate decisions that need context from invariants the system can enforce. Keep the reason for a boundary near the code that owns it. Use an [architectural fitness function](https://evolutionaryarchitecture.com/) when violating the boundary has a concrete consequence.
+
+A module can stay under a line limit by moving the same coupling into helpers. If the actual problem is that the domain layer imports the database driver, test the dependency graph. Try an indirect import and a legitimate adapter. Revise the check if it misses the dependency or blocks the adapter.
+
+Run the check against the failure and a working implementation before retiring redundant prose. Preserve explanations needed to maintain the check.
+
+## Investigate guidance that depends on judgment
+
+Choose real tasks where the instruction could matter, including a case where following it too eagerly would hurt. Decide in advance which behavior to observe, what would change your mind, and what uncertainty would remain. [Preregistration](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/) helps distinguish a prediction from a story invented after seeing the results.
+
+Compare runs with and without the relevant passage under similar conditions. Isolate workspaces and inspect which instructions actually reached the agent. An unread file tells you about discovery. It tells you little about the value of its advice.
+
+Where practical, [blind the reviewer](https://en.wikipedia.org/wiki/Blinded_experiment) to the condition. Examine the artifacts, the failures that matter to users, and any disagreement between automated checks and human judgment. Repeat uncertain comparisons if the decision warrants the cost.
+
+## Decide what to change
+
+If scores improve while a real task gets worse, investigate the shortcut before trusting the score. Narrow overly broad guidance to the situation where it helped. Keep examples that explain a difficult trade-off. When results are inconclusive, state the limitation and avoid deleting protective guidance on the strength of a noisy comparison.

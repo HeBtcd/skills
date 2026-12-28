@@ -88,20 +88,10 @@ for (const file of skillFiles) {
   const h1s = lines.slice(bodyStart).filter((line) => line.startsWith('# '));
   if (h1s.length !== 1) fail(file, 1, `expected exactly one H1, found ${h1s.length}`);
 
-  const numbered = [];
-  lines.slice(bodyStart).forEach((line, offset) => {
-    const match = line.match(/^(\d+)\.\s+/);
-    if (match) numbered.push({ n: Number(match[1]), line: bodyStart + offset + 1 });
-  });
-  if (numbered.length === 0) fail(file, 1, 'no numbered items found');
-  if (numbered.length > 9) fail(file, numbered[9].line, `too many items: ${numbered.length}`);
-  numbered.forEach((item, index) => {
-    if (item.n !== index + 1) fail(file, item.line, `item numbering jumps to ${item.n}`);
-    const firstLine = lines[item.line - 1];
-    if (!/\[[^\]]+\]\([^)]+\)/.test(firstLine)) {
-      fail(file, item.line, `item ${item.n} lacks a linked source`);
-    }
-  });
+  const heading = lines.indexOf(h1s[0], bodyStart);
+  if (heading >= 0 && !lines.slice(heading + 1).some(line => line.trim())) {
+    fail(file, heading + 1, 'missing skill body');
+  }
 }
 
 if (exists('.claude-plugin/plugin.json')) {

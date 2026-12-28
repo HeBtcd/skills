@@ -1,21 +1,35 @@
 ---
 name: hebtcd-skill-creator
 disable-model-invocation: true
-description: "Compose a Skill as a trigger pointer in front of an ordered basis of Things: decide whether it deserves to exist, when it fires, which moments in what order, what each moment orders done, what evidence each carries, where each piece physically lives, and how the draft gets falsified. Use when writing, re-cutting, or auditing a Skill."
+description: "Write or revise an agent skill around a decision the agent gets wrong. Use when creating a skill, diagnosing a brittle workflow, or checking whether an instruction rewards the wrong behavior."
 ---
 
 # Hebtcd Skill Creator
 
-A Skill is a trigger pointer in front of an ordered basis of Things. Seven moments, in the order the work meets them. This file is written in the form it mandates; audit it against itself.
+Start with a piece of work that went wrong. Find the earliest choice where better guidance would have changed the result.
 
-1. **[No useful no-op](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)** (Shihipar): search for an existing project before writing, then state in one sentence the behavior this skill installs that the agent lacks by default, or stop. Passes when the sentence names behavior, not knowledge.
-   > A skill that restates what Claude would do by default adds context without adding value.
-2. **[The pointer decides reach](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md)** (Pocock): write `description` as the spine compressed into one verb chain plus positive triggers, one per branch, and set `disable-model-invocation: true` when firing must stay a deliberate decision: side effects, scaffolding timing, or cost the user did not ask for. Passes when every trigger lands on exactly one moment and every moment is reachable.
-   > The pointer's _wording_, not its target, decides when the agent reaches the material, and how reliably.
-3. **[Occam's razor](https://plato.stanford.edu/entries/simplicity/)** (Aquinas): lay one decision moment per numbered item in execution order, cap the count near nine, and cut every fence sentence: real Things carry their own scope, so a fence is smoke for overlapping vectors and the fix is merge or redraw, never more words. Passes when no two moments can be made to claim the same decision.
-   > If a thing can be done adequately by means of one, it is superfluous to do it by means of several; for we observe that nature does not employ two instruments where one suffices
-4. **[Verifiability, not truth](https://en.wikipedia.org/wiki/Wikipedia:Verifiability)**: write each moment as its action and acceptance check in the fewest words that still execute; a moment whose completion test cannot be written is a creed, and creeds get nodded at and skipped. Write the moment as the Thing itself under its established name, since an invented name retrieves nothing from pretraining and forces you to author the encyclopedia it failed to activate. Passes when every moment answers what done looks like.
-5. **[Ad fontes](https://en.wikipedia.org/wiki/Ad_fontes)**: link every Thing to a checkable primary source; local transcripts and private files are not sources, and the author's unsupported assertion count is zero. Deploy a verbatim quote only as audit equipment, never content: it is the fidelity oracle for the rewrite it sits beside, earned only where drift pressure is real (counterintuitive doctrine, war on the model's default behavior, or phrasing that is itself a precision instrument), and only the source's load-bearing sentence, because a ripped quote is slop in application. Passes when every quote sits adjacent to the rewrite it audits and survives fetch-and-verify.
-6. **[Progressive disclosure](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)** (Anthropic): open with a one-line frame stating the transformation and the moment count, inline only what every run needs, push mutually exclusive branches into `references/*.md`, and treat a dispatch table as a first-class moment. Weave citations as author plain text with the link on the title, and no em-dashes in authored prose. Passes when no run has to read branch material it does not need.
-7. **[Falsifiability](https://web.stanford.edu/~paulsko/papers/Popper_CandR.pdf)** (Popper, 1963): read the draft as the model meeting it cold, run it against real work, and audit it against this file; a rule the artifact itself violates is refuted no matter how well it reads. Passes when violations found in use change the draft rather than the excuses.
-   > Every 'good' scientific theory is a prohibition: it forbids certain things to happen.
+## Find the decision
+
+Read the request, the artifact, and the user's correction together. Look for an existing skill or project convention that already owns this choice. If the agent lacked a tool or a fact, fix that gap at its source. A new paragraph cannot give an agent access to a missing file.
+
+Use the user's own words for the situations that should trigger the skill. Try a nearby request that sounds similar but needs different treatment. Put that distinction in the description if it affects routing. Keep manual invocation for deliberate actions and follow the repository's frontmatter conventions.
+
+## Write for the person doing the work
+
+Put the useful action where the decision occurs. Explain the consequence of choosing badly if it is easy to miss. Use a worked example for a judgment call, an executable check for a mechanical invariant, and a source link where a reader might need to verify a claim. Let the task determine the structure.
+
+A reader should be able to start with `SKILL.md`. Move lengthy alternatives into linked references and say what makes each relevant. See [progressive disclosure](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills).
+
+## Look for the shortcut
+
+Imagine an agent following the draft literally while leaving the original problem unsolved. What could it count, recite, or ask the user to approve instead of doing the work? Remove that incentive. Keep hard constraints that protect the user or define correctness.
+
+For example, a rule to ask a clarifying question on every request rewards interruptions. If the user says “make the logo smaller” and identifies the logo, resize it. If “smaller” could mean download size or visual size and the context gives no clue, ask which cost matters.
+
+For a skill that edits a requirements file, apply the same confirmed decision twice and inspect the diff. Also try a near duplicate with a changed limit. A no-op implementation would look perfect on the first experiment and lose the user's change on the second.
+
+## Revisit the draft
+
+Try the original failure and a different case without coaching the agent. Compare the resulting work with what the user needed. Inspect unexpected successes as carefully as failures. A better result may come from a tool, a clearer request, or an accidental shortcut.
+
+Revise the instruction that influenced the bad choice. Remove instructions that merely generate reports. When a trial is unavailable, distinguish a prediction from an observed result.
