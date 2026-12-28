@@ -63,13 +63,25 @@ test('rejects missing or false disable-model-invocation', () => {
   }
 });
 
-test('rejects item numbering jumps', () => {
-  const jumped = validSkill('\n3. **[Second](https://example.com/2)**: skip number two.\n');
-  const dir = fixture({ 'skills/demo/SKILL.md': jumped });
+test('allows a short example or a long procedure without a citation quota', () => {
+  const header = validSkill().split('One step.')[0];
+  const steps = Array.from({ length: 12 }, (_, i) => `${i+1}. Inspect fixture ${i}.`).join('\n');
+  for (const body of ['Compare the output with the failing example.', steps]) {
+    const dir = fixture({ 'skills/demo/SKILL.md': header + body });
+    try {
+      assert.equal(runCheck(dir).status, 0);
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  }
+});
+
+test('rejects a skill with only a heading', () => {
+  const dir = fixture({ 'skills/demo/SKILL.md': validSkill().split('One step.')[0] });
   try {
     const result = runCheck(dir);
     assert.notEqual(result.status, 0);
-    assert.match(result.stderr, /item numbering jumps to 3/);
+    assert.match(result.stderr, /missing skill body/);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
