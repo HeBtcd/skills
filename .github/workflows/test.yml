@@ -3,6 +3,10 @@ name: test
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   check:
@@ -13,3 +17,22 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+
+  publish:
+    needs: check
+    if: github.repository == 'HeBtcd/skills' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/publish-content.mjs
+        env:
+          CONTENT_ENDPOINT: https://hexson.dev/api/content/skills
+          CONTENT_PAGE: https://hexson.dev/skills
+          CONTENT_PATTERN: skills/{slug}/SKILL.md
+          CONTENT_TOKEN: ${{ secrets.HEXSON_CONTENT_TOKEN }}
