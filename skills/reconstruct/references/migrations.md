@@ -1,9 +1,9 @@
 # Migrations
 
-Separate compatibility, mapping accuracy and reversibility. Three steps.
+Recover the source rule and test the effect at the actual destination. Three decisions.
 
-1. **Hyrum's Law** (Wright, [Hyrum's Law](https://www.hyrumslaw.com/)). Check consumers separately from the old implementation. Finish when promises, observed behavior, demonstrated reliance and unknowns are distinct, with a test or migration path for each risk.
+1. **[Compatibility](https://www.hyrumslaw.com/)** (Wright). Identify which promises and observed quirks consumers depend on. Verify the deployed backend, version and execution path. A capability on a sibling backend leaves this path untested.
 
-2. **Mutation testing** (PIT, [Basic concepts](https://pitest.org/quickstart/basic_concepts/)). Where possible, swap two distinct meanings in a copy while keeping counts and its inverse consistent. Run the independent check against the copy. Finish with the control marked detected, missed or inapplicable, reserving the verdict for the original mapping.
+2. **[Differential testing](https://github.com/csmith-project/csmith)** (Yang et al.). When a source operation is missing and you need to reproduce it, isolate the governing rule. Vary inputs that distinguish competing explanations, then combine them. Implement the inferred rule deterministically where the source permits. Reserve fresh source observations to challenge it. Compare consequences through a consumer independent of the translator. Distinguish matching behavior from knowing the original implementation.
 
-3. **Inverses** (UCL, [Conditions for invertibility](https://www.homepages.ucl.ac.uk/~ucahmto/0005_2021/Ch2.S10.html)). Prefer a bijection on required distinctions. For forward f and reverse g, test f(g(d)) = d for target coverage and g(f(s)) = s for original recovery. Finish when each claimed direction has evidence and every collision is justified by the task or recorded as lost identity.
+3. **[Inverses](https://www.ucl.ac.uk/~ucahmto/0005_2021/Ch2.S10.html)** (UCL). When recovery matters, test each promised direction using the consumer's equality. Look for distinct sources collapsed to the same representation. A consistent encoder and decoder can both swap two meanings. Check against an independently labeled source example even when the round trip succeeds.

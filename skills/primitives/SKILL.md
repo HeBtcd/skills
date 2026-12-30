@@ -1,30 +1,24 @@
 ---
 name: primitives
 disable-model-invocation: true
-description: "Derive relative primitives from a caller’s domain edit, test existing providers, and prune capabilities and wrappers. Use for independent downstream problems, research assumptions, repository splits, agent tools, declarative APIs, learned providers, or creative choices."
+description: "Find which domain capabilities a caller needs by removing one and rebuilding the outcome."
 ---
 
 # Primitives
 
-Turn a caller’s intended change into a tested domain contract in seven decisions.
+Start with something the caller wants to change and what must stay true. Fix the [abstraction barrier](https://sicp.sourceacademy.org/chapters/2.1.2.html) before comparing designs. What can the caller know, choose and combine? Which guarantees belong to the provider?
 
-1. **[Abstraction barriers](https://sicp.sourceacademy.org/chapters/2.1.2.html)** (Abelson and Sussman with Sussman). Name the parent, caller, available facts, computations and authorized effects. Specify one change, what must stay fixed and how the caller will observe both. Finish with a falsifiable example and a second case reserved for transfer, with any cost limits.
+## Try removing a capability
 
-2. **[Problem decomposition](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html)** (Parnas). Assume perfect delivery. Trace each remaining difficulty to a missing upstream fact or effect, an agreed recipe, or a downstream decision with its own success criterion. For the last, hold the provider fixed and exhibit two valid results the consumer must distinguish. Record who chooses, what they control and what evidence decides. Recurse only on an independent question. Its answer may serve several parents.
+Set aside the ability across its aliases. Use the remaining operations to recover the same result, including relevant failures and costs. Keep the recipe if it works. A renamed option, privileged callback or caller reimplementing a provider guarantee still counts as a dependency.
 
-3. **[Progressive disclosure](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)** (Anthropic). Follow each applicable branch. Attach its result or missing prerequisite to the relevant dependency.
+For example, a caller can take the first result of an ordered search if it can afford the full list and reproduce the empty-result behavior. A caller asking whether the match is unique cannot answer from the first result alone.
 
-   | Decision | Procedure |
-   | --- | --- |
-   | Which premise can the parent borrow? | [Assumptions](references/assumptions.md) |
-   | Can repositories evolve independently? | [Repositories](references/repositories.md) |
-   | Which operations require host authority? | [Tools](references/tools.md) |
-   | How should a domain edit, model swap or creative choice be evaluated? | [Domain controls](references/controls.md) |
+If removal fails, show what distinguishes the cases, which effect becomes unreachable, or what remains untested. Recheck dependent recipes after a cut. A necessary capability may still have a disposable wrapper. If claiming the design transfers, try the same contract on a different case. Necessity within one design leaves room for another.
 
-4. **[Your Game Is a Harness](https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code)** (Kukshtel). Shortlist established providers by adoption, maintenance and fit. Try a versioned implementation directly, then adapt or compose only where needed. Reproduce the baseline, edit one input, replay and locate the first difference without rebuilding when data suffices. Report history, warm-up or recovery, precision, latency, storage and integration cost. Requery changed external conditions. Identify the smallest unmet obligation before writing a replacement.
+## Follow the open question
 
-5. **[Irredundant generating sets](https://arxiv.org/abs/1705.05709)** (Jonušas and Troscheit). Withhold one capability at a time. After each removal update the basis and reconstruct every required outcome from the survivors. Keep the recipes. For each survivor give indistinguishable inputs needing different answers, an unreachable effect or an explicit gap. Claim only local irredundancy under the stated operations.
-
-6. **[Information hiding](https://www.cs.lafayette.edu/~gexia/cs301/resources/parnas.html)** (Parnas). Separately remove the wrapper. Try inlining the recipe or calling the provider directly. Retain a module only for a decision, invariant, authority or measured change cost it takes off callers. Distinguish an independent research problem from a package boundary.
-
-7. **[Threshold and ceiling](https://www.cs.cmu.edu/~amulet/papers/futureofhciACM.pdf)** (Myers, Hudson and Pausch). Freeze the surface. Try the ordinary edit and reserved case using only the published contract. Record who tried them. Count domain edits, new code, iterations and runtime. Fail any recipe that hides the domain solver in caller code or an unconstrained callback. Stop when both changes preserve the invariants within the stated budgets. Reopen only for a counterexample or measurable gain. Mark unrun checks and their blockers.
+- Does the answer depend on an unresolved premise? [Assumptions](references/assumptions.md)
+- Can the parts ship independently? [Repositories](references/repositories.md)
+- What must the host provide? [Tools](references/tools.md)
+- Can callers express an edit or swap providers while preserving the result? [Domain controls](references/controls.md)

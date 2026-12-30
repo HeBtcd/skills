@@ -1,18 +1,18 @@
 ---
 name: hebtcd-skill-creator
 disable-model-invocation: true
-description: "Write or revise an agent skill around a decision the agent gets wrong. Use when creating a skill, diagnosing a brittle workflow, or checking whether an instruction rewards the wrong behavior."
+description: "Write or revise a skill around a decision better guidance would change."
 ---
 
 # Hebtcd Skill Creator
 
-Start with a piece of work that went wrong. Find the earliest choice where better guidance would have changed the result.
+Start at the choice where guidance could change the outcome. A recurring mistake is useful evidence. For a new task, name the plausible mistake and test that prediction.
 
 ## Find the decision
 
-Read the request, the artifact, and the user's correction together. Look for an existing skill or project convention that already owns this choice. If the agent lacked a tool or a fact, fix that gap at its source. A new paragraph cannot give an agent access to a missing file.
+Use the request and any available work or corrections. Look for an existing skill or project convention that already owns this choice. If the agent lacked a tool or a fact, fix that gap at its source. A new paragraph cannot give an agent access to a missing file.
 
-Use the user's own words for the situations that should trigger the skill. Try a nearby request that sounds similar but needs different treatment. Put that distinction in the description if it affects routing. Keep manual invocation for deliberate actions and follow the repository's frontmatter conventions.
+For a manual skill, give the user a short description of the decision it helps with. This repository uses manual invocation. Where automatic routing is enabled, use the words callers use and distinguish nearby requests that need different handling.
 
 ## Write for the person doing the work
 
@@ -30,6 +30,6 @@ For a skill that edits a requirements file, apply the same confirmed decision tw
 
 ## Revisit the draft
 
-Try the original failure and a different case without coaching the agent. Compare the resulting work with what the user needed. Inspect unexpected successes as carefully as failures. A better result may come from a tool, a clearer request, or an accidental shortcut.
+Try the draft on the motivating task. If the advice is meant to transfer, change the setting and see whether the same decision still matters. Compare the resulting work with what the user needed. Inspect unexpected successes as carefully as failures. A better result may come from a tool, a clearer request, or an accidental shortcut.
 
 Revise the instruction that influenced the bad choice. Remove instructions that merely generate reports. When a trial is unavailable, distinguish a prediction from an observed result.
