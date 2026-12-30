@@ -1,7 +1,7 @@
 ---
 name: primitives
 disable-model-invocation: true
-description: "Find which domain capabilities a caller needs by removing one and rebuilding the outcome."
+description: "Test which capabilities callers need and which module boundaries let them change independently."
 ---
 
 # Primitives
@@ -18,6 +18,7 @@ If removal fails, show what distinguishes the cases, which effect becomes unreac
 
 ## Follow the open question
 
+- Does one change force unrelated changes elsewhere? [Module boundaries and coupling](references/boundaries.md)
 - Does the answer depend on an unresolved premise? [Assumptions](references/assumptions.md)
 - Can the parts ship independently? [Repositories](references/repositories.md)
 - What must the host provide? [Tools](references/tools.md)
