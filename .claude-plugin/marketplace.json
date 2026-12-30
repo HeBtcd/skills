@@ -9,7 +9,7 @@
     {
       "name": "skills",
       "source": "./",
-      "description": "Agent skills indexed by moment of need: infer intent, check assumptions, match conventions, design for failure, write for the audience, verify before shipping.",
+      "description": "Agent skills indexed by moment of need: infer intent, check assumptions, trace prior art, design for failure, write for the audience, verify before shipping.",
       "category": "engineering"
     }
   ]
