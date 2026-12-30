@@ -47,7 +47,23 @@ test('passes a minimal valid skill repo', () => {
   }
 });
 
-test('rejects missing or false disable-model-invocation', () => {
+test('allows automatic discovery for is-this-a-thing and catches an accidental opt-out', () => {
+  const file = 'skills/is-this-a-thing/SKILL.md';
+  const manual = validSkill().replace('name: demo', 'name: is-this-a-thing');
+  const dir = fixture({ [file]: manual.replace('disable-model-invocation: true\n', '') });
+  try {
+    const result = runCheck(dir);
+    assert.equal(result.status, 0, result.stderr);
+    fs.writeFileSync(path.join(dir, file), manual);
+    const blocked = runCheck(dir);
+    assert.notEqual(blocked.status, 0);
+    assert.match(blocked.stderr, /automatic discovery/);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('rejects missing or false disable-model-invocation for manual skills', () => {
   const missing = validSkill().replace('disable-model-invocation: true\n', '');
   const disabledFalse = validSkill().replace('disable-model-invocation: true', 'disable-model-invocation: false');
   const dirMissing = fixture({ 'skills/demo/SKILL.md': missing });

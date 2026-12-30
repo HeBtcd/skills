@@ -6,7 +6,7 @@
 
 * [`skills/`](skills/)：`algebraize`、`compiler-engineering`、`fitness-functions`、`for-the-audience`、`hebtcd-skill-creator`、`is-this-a-thing`、`let-it-crash`、`open-from-day-one`、`performance-engineering`、`pin`、`play-it-back`、`primitives`、`reconstruct`、`research-to-production`、`show-your-math`、`slim`、`what-is-your-taste`
 * 清单：[`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)、[`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)
-* 手动触发：全部 17 个技能均设置 `disable-model-invocation: true`
+* [`is-this-a-thing`](skills/is-this-a-thing/SKILL.md) 支持自动调用，其余技能由用户手动调用。
 
 ## 快速开始
 
