@@ -1,7 +1,5 @@
-# Tools
+# Host authority
 
-Separate programmable policy from host authority. Two steps.
+Try the ordinary caller's path. Identify the fact, permission or atomic effect a shortcut supplies. If the caller can reproduce it through public operations, compare the costs and failure behavior before keeping a wrapper.
 
-1. **Granularity** (Shipper and Claude, [Agent-native Architectures](https://every.to/guides/agent-native)). Reproduce the shortcut's relied-on behavior with the proposed operations alone. Look for hidden facts such as tie order. Finish when each shortcut is replaceable by a demonstrated recipe, retained for a stated reason or blocked on a specific gap.
-
-2. **Escape hatches** (AWS, [Customize constructs](https://docs.aws.amazon.com/cdk/v2/guide/cfn-layer.html)). Vary a policy the shortcut fixes while keeping validation in the host. In a simulator, submit an invalid request and compare state before and after. Finish with the alternative call path and evidence of rejection without unintended effects, marking untested constraints explicitly.
+When choosing an existing tool, test the relevant behavior on the version you will use. Adapt only the missing part. If callers can vary policy, check that the host still enforces its guarantees. For example, a rejected transfer should leave both balances intact regardless of how the caller chose the amount.
