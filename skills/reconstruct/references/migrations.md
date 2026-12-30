@@ -1,9 +1,17 @@
 # Migrations
 
-Recover the source rule and test the effect at the actual destination. Three decisions.
+## Choose the reference
 
-1. **[Compatibility](https://www.hyrumslaw.com/)** (Wright). Identify which promises and observed quirks consumers depend on. Verify the deployed backend, version and execution path. A capability on a sibling backend leaves this path untested.
+When several consumers already share a contract, try one unchanged against the destination before designing a new interface. Pick the version and behavior they actually depend on. Compare the cost of honoring that contract with the cost of changing its consumers.
 
-2. **[Differential testing](https://github.com/csmith-project/csmith)** (Yang et al.). When a source operation is missing and you need to reproduce it, isolate the governing rule. Vary inputs that distinguish competing explanations, then combine them. Implement the inferred rule deterministically where the source permits. Reserve fresh source observations to challenge it. Compare consequences through a consumer independent of the translator. Distinguish matching behavior from knowing the original implementation.
+Use an independent [conformance suite](https://source.android.com/docs/compatibility/cts) or a reference implementation to expose missing behavior. Keep unsupported cases and local requirements visible. Passing a suite covers what it exercises. A behavior callers rely on may even be an [undocumented quirk](https://www.hyrumslaw.com/).
 
-3. **[Inverses](https://www.ucl.ac.uk/~ucahmto/0005_2021/Ch2.S10.html)** (UCL). When recovery matters, test each promised direction using the consumer's equality. Look for distinct sources collapsed to the same representation. A consistent encoder and decoder can both swap two meanings. Check against an independently labeled source example even when the round trip succeeds.
+## Recover a missing rule
+
+Compare equivalent inputs and histories through the deployed paths. Look for the first difference that changes an outcome, including a failure or side effect. Vary inputs that distinguish competing explanations. Check the inferred rule against fresh observations independent of the translator.
+
+If the same translation recurs, see what a shared definition can generate. Check the result with evidence outside that definition. Two generated sides can agree on the same mistake.
+
+## Check the promised direction
+
+For recovery, look for distinct originals that collapse into one result. For target coverage, find a source witness for each required outcome. Even a perfect round trip can swap two meanings in both directions. Check an independently labeled example.
