@@ -1,7 +1,7 @@
 ---
 name: research-to-production
 disable-model-invocation: true
-description: "Test technical choices against real project requirements. Use for build vs. buy decisions, finding proven implementations, diagnosing migration regressions, comparing open source and commercial tools, and testing whether a paper's results carry over to production. Also use for deep technical research and competing hypotheses. Skip routine edits and straightforward lookups."
+description: "Compare proven options on real project inputs before choosing what to reuse or build."
 ---
 
 # Research to Production
@@ -19,7 +19,7 @@ For research alone, define the environment, candidates, baseline, and decisive o
 ## Find what others have already solved
 
 - Read nearby implementations, records of failed attempts, and official examples for the installed version. Follow the call path to the actual inputs and outputs. Find out why existing capabilities went unused. If a viable path is already clear, test its key uncertainty directly.
-- When you need outside evidence, start with the goal and industry terminology. Follow up with specific APIs, formats, and failure symptoms. Consider native features, community implementations, established services, and editable assets as appropriate. Look where practitioners work, including sources beyond package registries. See [Finding and checking evidence](references/evidence.md) for search strategies.
+- When you need outside evidence, start with the goal and industry terminology. Follow up with specific APIs, formats, and failure symptoms. Consider native features, community implementations, established services, and editable assets as appropriate. Look where practitioners work, including sources beyond package registries. If search results repeat the same claims, use [Finding and checking evidence](references/evidence.md) to find a real consumer or a counterexample.
 - Trace claims to version-specific code, examples, release notes, migration guides, production retrospectives, and bug reports. Cross-check vendor claims and author benchmarks against independent evidence. Seek counterexamples to your preferred approach. When sources disagree, compare versions, tasks, and environments. Cite original links or local paths for facts that affect the choice.
 - Record access restrictions, unavailable channels, and the age of evidence. An unsuccessful search leaves the question open. Move to testing once more research is unlikely to change the decision.
 
