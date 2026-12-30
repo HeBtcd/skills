@@ -6,7 +6,7 @@ Skills packaged as a Claude Code plugin marketplace (`.claude-plugin`) and `npx 
 
 * [`skills/`](skills/): `algebraize`, `compiler-engineering`, `fitness-functions`, `for-the-audience`, `hebtcd-skill-creator`, `is-this-a-thing`, `let-it-crash`, `open-from-day-one`, `performance-engineering`, `pin`, `play-it-back`, `primitives`, `reconstruct`, `research-to-production`, `show-your-math`, `slim`, `what-is-your-taste`
 * Manifests: [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)
-* Manual invocation: all 17 skills set `disable-model-invocation: true`
+* [`is-this-a-thing`](skills/is-this-a-thing/SKILL.md) supports automatic discovery. Invoke the other skills manually.
 
 ## Getting Started
 

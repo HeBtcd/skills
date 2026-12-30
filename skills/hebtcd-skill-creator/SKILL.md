@@ -12,7 +12,7 @@ Start at the choice where guidance could change the outcome. A recurring mistake
 
 Use the request and any available work or corrections. Look for an existing skill or project convention that already owns this choice. If the agent lacked a tool or a fact, fix that gap at its source. A new paragraph cannot give an agent access to a missing file.
 
-For a manual skill, give the user a short description of the decision it helps with. This repository uses manual invocation. Where automatic routing is enabled, use the words callers use and distinguish nearby requests that need different handling.
+For a manual skill, give the user a short description of the decision it helps with. This repository defaults to manual invocation. Enable automatic discovery only when the agent needs to recognize the task without a user naming the skill. Where automatic routing is enabled, use the words callers use and distinguish nearby requests that need different handling.
 
 ## Write for the person doing the work
 
