@@ -81,7 +81,7 @@ for (const file of skillFiles) {
   if (!name) fail(file, 1, 'missing frontmatter name');
   if (name !== dirName) fail(file, 1, `frontmatter name '${name}' does not match directory '${dirName}'`);
   if (!description) fail(file, 1, 'missing frontmatter description');
-  if (dirName === 'is-this-a-thing') {
+  if (['fitness-functions', 'is-this-a-thing'].includes(dirName)) {
     if (Object.hasOwn(data, 'disable-model-invocation')) {
       fail(file, 1, 'omit disable-model-invocation for automatic discovery');
     }

@@ -6,7 +6,7 @@
 
 * [`skills/`](skills/)：`algebraize`、`compiler-engineering`、`fitness-functions`、`for-the-audience`、`hebtcd-skill-creator`、`is-this-a-thing`、`let-it-crash`、`open-from-day-one`、`performance-engineering`、`pin`、`play-it-back`、`primitives`、`reconstruct`、`research-to-production`、`show-your-math`、`slim`、`what-is-your-taste`
 * 清单：[`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)、[`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)
-* [`is-this-a-thing`](skills/is-this-a-thing/SKILL.md) 支持自动调用，其余技能由用户手动调用。
+* [`fitness-functions`](skills/fitness-functions/SKILL.md) 和 [`is-this-a-thing`](skills/is-this-a-thing/SKILL.md) 支持自动调用，其余技能由用户手动调用。
 
 ## 快速开始
 
