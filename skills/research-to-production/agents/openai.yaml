@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research to Production"
+  short_description: "查找成熟实现，用真实样例对照验证，再决定复用、改造或自研"
+  default_prompt: "用 $research-to-production 查找解决当前需求的成熟实现，核对项目约束并验证最有希望的方案。"
