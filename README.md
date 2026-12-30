@@ -7,7 +7,6 @@
 * [`skills/`](skills/): `algebraize`, `axiomatize`, `compiler-engineering`, `decouple`, `fitness-functions`, `for-the-audience`, `hebtcd-skill-creator`, `is-this-a-thing`, `let-it-crash`, `open-from-day-one`, `performance-engineering`, `pin`, `play-it-back`, `primitives`, `reconstruct`, `research-to-production`, `show-your-math`, `slim`, `what-is-your-taste`, `when-in-rome`
 * Manifests: [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)
 * Manual invocation: all 20 skills set `disable-model-invocation: true`
-* [`primitives`](skills/primitives/SKILL.md) and [`reconstruct`](skills/reconstruct/SKILL.md) load branch procedures under `references/`
 
 ## Getting Started
 
