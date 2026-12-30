@@ -1,6 +1,6 @@
 # Retention
 
-Decide which facts must survive before information is lost. Three decisions.
+Decide which facts must survive before information is lost.
 
 1. **[Data processing inequality](https://people.lids.mit.edu/yp/homepage/data/simple-ima.pdf)** (Polyanskiy and Wu). Trace a required distinction from its first observable point to the future reader. Include sampling gaps, ordering, expiry and independent side information. Identify the last opportunity to preserve it before an irreversible operation.
 
