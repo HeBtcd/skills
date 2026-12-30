@@ -1,12 +1,20 @@
 ---
 name: fitness-functions
 disable-model-invocation: true
-description: "Audit agent instructions and architectural constraints. Use when deciding what belongs in code, which guidance changes real work, or whether a metric hides a regression."
+description: "Remove accidental complexity and test whether safeguards catch real regressions."
 ---
 
 # Fitness Functions
 
 Find a failure the team cares about. Trace how an agent could produce it while following the current guidance.
+
+## Remove accidental complexity first
+
+Name the behavior the user depends on. Separate the constraints inherent in that behavior from work created by the current implementation. Try removing the source of the failure before adding a rule, metric, or review step.
+
+For example, two manually maintained lists of supported formats can drift. If both consumers can read the same registry, derive both lists from it. Add a format once and check that both consumers handle it. Also try an unsupported format. If the consumers intentionally expose different subsets, preserve that distinction and test each boundary.
+
+Keep a simpler design when it preserves the required behavior and eliminates the failure path. When the risk remains, choose a check that would catch the actual failure.
 
 ## Protect the behavior
 
@@ -18,7 +26,7 @@ Run the check against the failure and a working implementation before retiring r
 
 ## Investigate guidance that depends on judgment
 
-Choose real tasks where the instruction could matter, including a case where following it too eagerly would hurt. Decide in advance which behavior to observe, what would change your mind, and what uncertainty would remain. [Preregistration](https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500/) helps distinguish a prediction from a story invented after seeing the results.
+Choose real tasks where the instruction could matter, including a case where following it too eagerly would hurt. Decide in advance which behavior to observe, what would change your mind, and what uncertainty would remain. Record that prediction before inspecting the results.
 
 Compare runs with and without the relevant passage under similar conditions. Isolate workspaces and inspect which instructions actually reached the agent. An unread file tells you about discovery. It tells you little about the value of its advice.
 
