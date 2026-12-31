@@ -118,17 +118,13 @@ if (exists('.claude-plugin/plugin.json') && exists('.claude-plugin/marketplace.j
 
 for (const readme of ['README.md', 'README.zh-CN.md']) {
   if (!exists(readme)) continue;
-  const line = read(readme)
-    .split(/\r?\n/)
-    .find((item) => item.startsWith('* [`skills/`](skills/)'));
-  if (!line) {
-    fail(readme, 1, 'missing skills/ list line');
-    continue;
-  }
-  const listed = [...line.matchAll(/`([^`]+)`/g)]
-    .map((match) => match[1])
-    .filter((item) => item !== 'skills/')
-    .sort();
+  const listed = [
+    ...new Set(
+      [...read(readme).matchAll(/\]\(skills\/([^/)\s]+)\/SKILL\.md(?:#[^)\s]*)?\)/g)].map(
+        (match) => match[1]
+      )
+    ),
+  ].sort();
   if (JSON.stringify(listed) !== JSON.stringify(skillNames)) {
     fail(readme, 1, `skills/ list out of sync: expected ${skillNames.join(', ')}, got ${listed.join(', ')}`);
   }

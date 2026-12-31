@@ -133,16 +133,37 @@ test('rejects a redundant plugin skills array', () => {
   }
 });
 
-test('rejects an out-of-sync README skills list', () => {
+test('accepts grouped and repeated README SKILL.md links', () => {
   const dir = fixture({
     'skills/demo/SKILL.md': validSkill(),
-    'README.md': '* [`skills/`](skills/): `demo`, `ghost`\n',
+    'README.md': '* Group: [`demo`](skills/demo/SKILL.md)\n\nSee [`demo`](skills/demo/SKILL.md).\n',
   });
   try {
     const result = runCheck(dir);
-    assert.notEqual(result.status, 0);
-    assert.match(result.stderr, /skills\/ list out of sync/);
+    assert.equal(result.status, 0, result.stderr);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('rejects an out-of-sync README skills list', () => {
+  const extraDir = fixture({
+    'skills/demo/SKILL.md': validSkill(),
+    'README.md': '* Group: [`demo`](skills/demo/SKILL.md), [`ghost`](skills/ghost/SKILL.md)\n',
+  });
+  const missingDir = fixture({
+    'skills/demo/SKILL.md': validSkill(),
+    'README.md': '# skills\n\nNo skill links here.\n',
+  });
+  try {
+    const extraResult = runCheck(extraDir);
+    assert.notEqual(extraResult.status, 0);
+    assert.match(extraResult.stderr, /skills\/ list out of sync/);
+    const missingResult = runCheck(missingDir);
+    assert.notEqual(missingResult.status, 0);
+    assert.match(missingResult.stderr, /skills\/ list out of sync/);
+  } finally {
+    fs.rmSync(extraDir, { recursive: true, force: true });
+    fs.rmSync(missingDir, { recursive: true, force: true });
   }
 });

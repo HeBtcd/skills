@@ -4,12 +4,12 @@
     "name": "HeBtcd",
     "url": "https://github.com/HeBtcd"
   },
-  "description": "Reusable methods for coding agents, indexed by the moment you reach for them.",
+  "description": "Engineering decision checklists and review notes by HeBtcd.",
   "plugins": [
     {
       "name": "skills",
       "source": "./",
-      "description": "Agent skills indexed by moment of need: infer intent, check assumptions, trace prior art, design for failure, write for the audience, verify before shipping.",
+      "description": "Engineering decision checklists covering algebraic laws, compiler passes, fault tolerance, profiling, module boundaries, and spec control.",
       "category": "engineering"
     }
   ]
