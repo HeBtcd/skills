@@ -16,6 +16,10 @@ For example, a caller can take the first result of an ordered search if it can a
 
 If removal fails, show what distinguishes the cases, which effect becomes unreachable, or what remains untested. Recheck dependent recipes after a cut. A necessary capability may still have a disposable wrapper. If claiming the design transfers, try the same contract on a different case. Necessity within one design leaves room for another.
 
+## Freeze the basis as vectors
+
+Record the surviving basis alongside a portable conformance vector suite (for example, `vectors.json`) built from the distinguishing cases: valid regimes, boundary and invalid guards, and required failures. Verify every substitute implementation or target-language port against the same vectors so the contract, not one codebase, remains the source of truth.
+
 ## Follow the open question
 
 - Does one change force unrelated changes elsewhere? [Module boundaries and coupling](references/boundaries.md)
