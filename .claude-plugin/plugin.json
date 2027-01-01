@@ -1,7 +1,7 @@
 {
   "name": "skills",
   "version": "0.1.0",
-  "description": "Engineering decision checklists covering algebraic laws, compiler passes, fault tolerance, profiling, module boundaries, and spec control.",
+  "description": "Engineering decision checklists covering algebraic laws, compiler passes, fault tolerance, profiling, module boundaries, and one-line notes.",
   "author": {
     "name": "HeBtcd",
     "url": "https://github.com/HeBtcd"

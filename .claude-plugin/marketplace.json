@@ -9,7 +9,7 @@
     {
       "name": "skills",
       "source": "./",
-      "description": "Engineering decision checklists covering algebraic laws, compiler passes, fault tolerance, profiling, module boundaries, and spec control.",
+      "description": "Engineering decision checklists covering algebraic laws, compiler passes, fault tolerance, profiling, module boundaries, and one-line notes.",
       "category": "engineering"
     }
   ]
