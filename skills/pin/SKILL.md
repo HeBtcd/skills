@@ -1,21 +1,23 @@
 ---
 name: pin
 disable-model-invocation: true
-description: "Maintain a traceable baseline of approved requirements without silently changing scope."
+description: "Jot down a thought or the detail that brings it back."
 ---
 
 # Pin
 
-Keep approved requirements in one baseline file. State that active entries define the authorized scope for the work. Treat other suggestions as proposals. During an audit, flag work outside that scope.
+Write a sticky note for the person who was there. Use their language. Keep one short line per pin.
 
-## Apply a decision
+Read the surrounding exchange to understand what caught their attention. Save the name or image if it brings the moment back. When the thought is in the connection between things, keep that connection. Leave open questions open.
 
-Split the selected passage into independently testable constraints. Preserve qualifiers, units and exceptions. Attach the shortest useful source excerpt or turn reference to each. If approval covers only part of a passage, pin the confirmed part and resolve any ambiguity before adding more.
+“我知道玩法了：猎天使魔女” becomes
 
-Match each constraint by meaning and a stable kebab-case key. Insert new requirements once. Reapplying the same decision, even when rephrased, should leave the file unchanged.
+> 猎天使魔女
 
-## Handle a change
+“像太阳，但是这是骊龙的眼睛” becomes
 
-Compare conflicting values side by side. If the user already approved the replacement, apply it. Otherwise resolve the conflict before changing the active value. Give the replacement a distinct revision identifier and mark the old entry as superseded by that revision, or retracted if dropped.
+> 天上那轮太阳是骊龙的眼睛
 
-When history crowds the active baseline or the user requests compaction, move inactive revisions into a history section. Compare active requirements before and after. Check that a changed bound survives and that replaying an old passage cannot silently restore a superseded value.
+Stop there. The reader supplies the rest.
+
+Use the requested destination or the project's existing pins file. Default to `docs/pins.md` for a new project note. Keep unrelated pins, skip duplicates, and edit a corrected pin in place. A pin grants no permission to act.
